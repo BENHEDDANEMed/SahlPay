@@ -1,0 +1,300 @@
+{"merchant_id": "M-001", "name": "Station-service Essalam 1", "city": "Casablanca", "category": "carburant", "latitude": 33.539885, "longitude": -7.561423}
+{"merchant_id": "M-002", "name": "Télécom Riad 2", "city": "Oujda", "category": "télécom", "latitude": 34.672031, "longitude": -1.965024}
+{"merchant_id": "M-003", "name": "Épicerie Oasis 3", "city": "Marrakech", "category": "épicerie", "latitude": 31.593361, "longitude": -7.963114}
+{"merchant_id": "M-004", "name": "Carburants Al Baraka 4", "city": "Casablanca", "category": "carburant", "latitude": 33.610232, "longitude": -7.64902}
+{"merchant_id": "M-005", "name": "Parapharmacie Al Baraka 5", "city": "Tanger", "category": "pharmacie", "latitude": 35.718158, "longitude": -5.779134}
+{"merchant_id": "M-006", "name": "Café Zitoun 6", "city": "Casablanca", "category": "restauration", "latitude": 33.614799, "longitude": -7.577353}
+{"merchant_id": "M-007", "name": "Pharmacie Bouregreg 7", "city": "Tanger", "category": "pharmacie", "latitude": 35.744924, "longitude": -5.827755}
+{"merchant_id": "M-008", "name": "Parapharmacie Riad 8", "city": "Fes", "category": "pharmacie", "latitude": 33.981175, "longitude": -5.059453}
+{"merchant_id": "M-009", "name": "Télécom Majorelle 9", "city": "Agadir", "category": "télécom", "latitude": 30.395735, "longitude": -9.64598}
+{"merchant_id": "M-010", "name": "Supérette Annour 10", "city": "Fes", "category": "épicerie", "latitude": 34.002522, "longitude": -5.042659}
+{"merchant_id": "M-011", "name": "Épicerie Riad 11", "city": "Kenitra", "category": "épicerie", "latitude": 34.277197, "longitude": -6.576103}
+{"merchant_id": "M-012", "name": "Supérette Bouregreg 12", "city": "Marrakech", "category": "épicerie", "latitude": 31.6463, "longitude": -7.974266}
+{"merchant_id": "M-013", "name": "Télécom Essalam 13", "city": "Meknes", "category": "télécom", "latitude": 33.932116, "longitude": -5.510695}
+{"merchant_id": "M-014", "name": "Snack Essalam 14", "city": "Casablanca", "category": "restauration", "latitude": 33.591753, "longitude": -7.602324}
+{"merchant_id": "M-015", "name": "Market Online Annour 15", "city": "Marrakech", "category": "e-commerce", "latitude": 31.599095, "longitude": -7.973736}
+{"merchant_id": "M-016", "name": "Mini Market Zitoun 16", "city": "Fes", "category": "épicerie", "latitude": 33.984418, "longitude": -4.948095}
+{"merchant_id": "M-017", "name": "Station Majorelle 17", "city": "Casablanca", "category": "carburant", "latitude": 33.526258, "longitude": -7.574506}
+{"merchant_id": "M-018", "name": "Pharmacie Andalous 18", "city": "Marrakech", "category": "pharmacie", "latitude": 31.615294, "longitude": -7.921565}
+{"merchant_id": "M-019", "name": "Station Assafa 19", "city": "Tetouan", "category": "carburant", "latitude": 35.604987, "longitude": -5.346595}
+{"merchant_id": "M-020", "name": "Carburants Zitoun 20", "city": "Casablanca", "category": "carburant", "latitude": 33.526486, "longitude": -7.597628}
+{"merchant_id": "M-021", "name": "Snack Oasis 21", "city": "Kenitra", "category": "restauration", "latitude": 34.292435, "longitude": -6.579278}
+{"merchant_id": "M-022", "name": "Hanout Annour 22", "city": "Fes", "category": "épicerie", "latitude": 34.00297, "longitude": -5.048414}
+{"merchant_id": "M-023", "name": "Shop Riad 23", "city": "Oujda", "category": "e-commerce", "latitude": 34.660299, "longitude": -1.966263}
+{"merchant_id": "M-024", "name": "Market Online Essalam 24", "city": "Meknes", "category": "e-commerce", "latitude": 33.840451, "longitude": -5.501939}
+{"merchant_id": "M-025", "name": "Boutique Web Majorelle 25", "city": "Casablanca", "category": "e-commerce", "latitude": 33.521406, "longitude": -7.558528}
+{"merchant_id": "M-026", "name": "Recharge Oasis 26", "city": "Casablanca", "category": "télécom", "latitude": 33.532915, "longitude": -7.586479}
+{"merchant_id": "M-027", "name": "Carburants Yasmine 27", "city": "Kenitra", "category": "carburant", "latitude": 34.288592, "longitude": -6.616062}
+{"merchant_id": "M-028", "name": "Snack Medina 28", "city": "Tetouan", "category": "restauration", "latitude": 35.626454, "longitude": -5.374222}
+{"merchant_id": "M-029", "name": "Épicerie Riad 29", "city": "Casablanca", "category": "épicerie", "latitude": 33.579571, "longitude": -7.579187}
+{"merchant_id": "M-030", "name": "Épicerie Essalam 30", "city": "Tanger", "category": "épicerie", "latitude": 35.707588, "longitude": -5.89023}
+{"merchant_id": "M-031", "name": "Snack Assafa 31", "city": "Marrakech", "category": "restauration", "latitude": 31.62775, "longitude": -7.976392}
+{"merchant_id": "M-032", "name": "Phone Shop Medina 32", "city": "Oujda", "category": "télécom", "latitude": 34.65056, "longitude": -1.911843}
+{"merchant_id": "M-033", "name": "Grill Zitoun 33", "city": "Casablanca", "category": "restauration", "latitude": 33.563929, "longitude": -7.593757}
+{"merchant_id": "M-034", "name": "Phone Shop Al Amal 34", "city": "Tanger", "category": "télécom", "latitude": 35.706774, "longitude": -5.806614}
+{"merchant_id": "M-035", "name": "Pharmacie Essalam 35", "city": "Casablanca", "category": "pharmacie", "latitude": 33.577454, "longitude": -7.632978}
+{"merchant_id": "M-036", "name": "Épicerie Medina 36", "city": "Marrakech", "category": "épicerie", "latitude": 31.666463, "longitude": -7.938384}
+{"merchant_id": "M-037", "name": "Épicerie Al Amal 37", "city": "Tanger", "category": "épicerie", "latitude": 35.810664, "longitude": -5.792157}
+{"merchant_id": "M-038", "name": "Hanout Majorelle 38", "city": "Marrakech", "category": "épicerie", "latitude": 31.617625, "longitude": -8.034064}
+{"merchant_id": "M-039", "name": "Snack Bouregreg 39", "city": "Tetouan", "category": "restauration", "latitude": 35.612588, "longitude": -5.373799}
+{"merchant_id": "M-040", "name": "Grill Annour 40", "city": "Kenitra", "category": "restauration", "latitude": 34.223788, "longitude": -6.614076}
+{"merchant_id": "M-041", "name": "Épicerie Al Fath 41", "city": "Tanger", "category": "épicerie", "latitude": 35.737133, "longitude": -5.887983}
+{"merchant_id": "M-042", "name": "Restaurant Atlas 42", "city": "Oujda", "category": "restauration", "latitude": 34.736693, "longitude": -1.958987}
+{"merchant_id": "M-043", "name": "Hanout Andalous 43", "city": "Fes", "category": "épicerie", "latitude": 33.972486, "longitude": -4.960966}
+{"merchant_id": "M-044", "name": "Épicerie Andalous 44", "city": "Fes", "category": "épicerie", "latitude": 34.036985, "longitude": -4.999973}
+{"merchant_id": "M-045", "name": "Snack Essalam 45", "city": "Casablanca", "category": "restauration", "latitude": 33.544974, "longitude": -7.634095}
+{"merchant_id": "M-046", "name": "Télécom Atlas 46", "city": "Marrakech", "category": "télécom", "latitude": 31.624494, "longitude": -7.921285}
+{"merchant_id": "M-047", "name": "Store Oasis 47", "city": "Casablanca", "category": "e-commerce", "latitude": 33.544924, "longitude": -7.537809}
+{"merchant_id": "M-048", "name": "Market Online Al Baraka 48", "city": "Meknes", "category": "e-commerce", "latitude": 33.85243, "longitude": -5.507251}
+{"merchant_id": "M-049", "name": "Phone Shop Oasis 49", "city": "Fes", "category": "télécom", "latitude": 33.959039, "longitude": -4.969748}
+{"merchant_id": "M-050", "name": "Hanout Al Baraka 50", "city": "Tanger", "category": "épicerie", "latitude": 35.713351, "longitude": -5.881156}
+{"merchant_id": "M-051", "name": "Carburants Essalam 51", "city": "Casablanca", "category": "carburant", "latitude": 33.599213, "longitude": -7.625368}
+{"merchant_id": "M-052", "name": "Station-service Al Baraka 52", "city": "Casablanca", "category": "carburant", "latitude": 33.62174, "longitude": -7.548268}
+{"merchant_id": "M-053", "name": "Supérette Atlas 53", "city": "Marrakech", "category": "épicerie", "latitude": 31.569925, "longitude": -7.948566}
+{"merchant_id": "M-054", "name": "Carburants Medina 54", "city": "Casablanca", "category": "carburant", "latitude": 33.579302, "longitude": -7.598478}
+{"merchant_id": "M-055", "name": "Hanout Oasis 55", "city": "Casablanca", "category": "épicerie", "latitude": 33.517423, "longitude": -7.605494}
+{"merchant_id": "M-056", "name": "Station Al Baraka 56", "city": "Marrakech", "category": "carburant", "latitude": 31.613258, "longitude": -7.929129}
+{"merchant_id": "M-057", "name": "Market Online Essalam 57", "city": "Casablanca", "category": "e-commerce", "latitude": 33.594948, "longitude": -7.569768}
+{"merchant_id": "M-058", "name": "Grill Riad 58", "city": "Fes", "category": "restauration", "latitude": 34.048037, "longitude": -4.956708}
+{"merchant_id": "M-059", "name": "Hanout Bouregreg 59", "city": "Casablanca", "category": "épicerie", "latitude": 33.562575, "longitude": -7.628277}
+{"merchant_id": "M-060", "name": "Boutique Web Yasmine 60", "city": "Agadir", "category": "e-commerce", "latitude": 30.448189, "longitude": -9.569893}
+{"merchant_id": "M-061", "name": "Épicerie Andalous 61", "city": "Casablanca", "category": "épicerie", "latitude": 33.61776, "longitude": -7.546769}
+{"merchant_id": "M-062", "name": "Mini Market Zitoun 62", "city": "Agadir", "category": "épicerie", "latitude": 30.404423, "longitude": -9.562659}
+{"merchant_id": "M-063", "name": "Hanout Andalous 63", "city": "Casablanca", "category": "épicerie", "latitude": 33.552491, "longitude": -7.546078}
+{"merchant_id": "M-064", "name": "Boutique Web Assafa 64", "city": "Casablanca", "category": "e-commerce", "latitude": 33.630838, "longitude": -7.585454}
+{"merchant_id": "M-065", "name": "Market Online Annour 65", "city": "Casablanca", "category": "e-commerce", "latitude": 33.582771, "longitude": -7.531774}
+{"merchant_id": "M-066", "name": "Supérette Al Fath 66", "city": "Fes", "category": "épicerie", "latitude": 34.052471, "longitude": -5.015433}
+{"merchant_id": "M-067", "name": "Store Al Baraka 67", "city": "Casablanca", "category": "e-commerce", "latitude": 33.518426, "longitude": -7.597473}
+{"merchant_id": "M-068", "name": "Carburants Al Fath 68", "city": "Agadir", "category": "carburant", "latitude": 30.480632, "longitude": -9.569655}
+{"merchant_id": "M-069", "name": "Supérette Riad 69", "city": "Marrakech", "category": "épicerie", "latitude": 31.60717, "longitude": -7.939338}
+{"merchant_id": "M-070", "name": "Recharge Assafa 70", "city": "Rabat", "category": "télécom", "latitude": 34.009907, "longitude": -6.853312}
+{"merchant_id": "M-071", "name": "Mini Market Assafa 71", "city": "Casablanca", "category": "épicerie", "latitude": 33.625944, "longitude": -7.568522}
+{"merchant_id": "M-072", "name": "Market Online Andalous 72", "city": "Fes", "category": "e-commerce", "latitude": 34.023852, "longitude": -5.067751}
+{"merchant_id": "M-073", "name": "Supérette Medina 73", "city": "Marrakech", "category": "épicerie", "latitude": 31.622514, "longitude": -7.960025}
+{"merchant_id": "M-074", "name": "Carburants Annour 74", "city": "Agadir", "category": "carburant", "latitude": 30.446862, "longitude": -9.624046}
+{"merchant_id": "M-075", "name": "Télécom Majorelle 75", "city": "Fes", "category": "télécom", "latitude": 34.07234, "longitude": -5.039616}
+{"merchant_id": "M-076", "name": "Restaurant Atlas 76", "city": "Agadir", "category": "restauration", "latitude": 30.373346, "longitude": -9.540028}
+{"merchant_id": "M-077", "name": "Station-service Andalous 77", "city": "Agadir", "category": "carburant", "latitude": 30.474136, "longitude": -9.589019}
+{"merchant_id": "M-078", "name": "Recharge Essalam 78", "city": "Rabat", "category": "télécom", "latitude": 33.978609, "longitude": -6.819085}
+{"merchant_id": "M-079", "name": "Shop Yasmine 79", "city": "Meknes", "category": "e-commerce", "latitude": 33.884518, "longitude": -5.586194}
+{"merchant_id": "M-080", "name": "Shop Oasis 80", "city": "Marrakech", "category": "e-commerce", "latitude": 31.599404, "longitude": -7.9393}
+{"merchant_id": "M-081", "name": "Snack Yasmine 81", "city": "Agadir", "category": "restauration", "latitude": 30.474771, "longitude": -9.584582}
+{"merchant_id": "M-082", "name": "Phone Shop Medina 82", "city": "Marrakech", "category": "télécom", "latitude": 31.677165, "longitude": -7.951861}
+{"merchant_id": "M-083", "name": "Restaurant Majorelle 83", "city": "Casablanca", "category": "restauration", "latitude": 33.589619, "longitude": -7.557902}
+{"merchant_id": "M-084", "name": "Station-service Medina 84", "city": "Fes", "category": "carburant", "latitude": 33.967398, "longitude": -5.033513}
+{"merchant_id": "M-085", "name": "Épicerie Annour 85", "city": "Rabat", "category": "épicerie", "latitude": 33.979, "longitude": -6.855636}
+{"merchant_id": "M-086", "name": "Mini Market Andalous 86", "city": "Casablanca", "category": "épicerie", "latitude": 33.552806, "longitude": -7.593889}
+{"merchant_id": "M-087", "name": "Mini Market Bouregreg 87", "city": "Meknes", "category": "épicerie", "latitude": 33.925875, "longitude": -5.493773}
+{"merchant_id": "M-088", "name": "Mini Market Medina 88", "city": "Oujda", "category": "épicerie", "latitude": 34.622108, "longitude": -1.926389}
+{"merchant_id": "M-089", "name": "Recharge Oasis 89", "city": "Meknes", "category": "télécom", "latitude": 33.923202, "longitude": -5.541764}
+{"merchant_id": "M-090", "name": "Station Al Baraka 90", "city": "Casablanca", "category": "carburant", "latitude": 33.5654, "longitude": -7.646317}
+{"merchant_id": "M-091", "name": "Grill Al Fath 91", "city": "Tanger", "category": "restauration", "latitude": 35.719305, "longitude": -5.837913}
+{"merchant_id": "M-092", "name": "Épicerie Bouregreg 92", "city": "Fes", "category": "épicerie", "latitude": 34.005382, "longitude": -5.000073}
+{"merchant_id": "M-093", "name": "Hanout Majorelle 93", "city": "Tanger", "category": "épicerie", "latitude": 35.754904, "longitude": -5.887966}
+{"merchant_id": "M-094", "name": "Snack Zitoun 94", "city": "Casablanca", "category": "restauration", "latitude": 33.604448, "longitude": -7.604305}
+{"merchant_id": "M-095", "name": "Recharge Majorelle 95", "city": "Meknes", "category": "télécom", "latitude": 33.843329, "longitude": -5.604974}
+{"merchant_id": "M-096", "name": "Station-service Essalam 96", "city": "Tetouan", "category": "carburant", "latitude": 35.596517, "longitude": -5.334652}
+{"merchant_id": "M-097", "name": "Télécom Essalam 97", "city": "Agadir", "category": "télécom", "latitude": 30.468507, "longitude": -9.58354}
+{"merchant_id": "M-098", "name": "Épicerie Riad 98", "city": "Marrakech", "category": "épicerie", "latitude": 31.683231, "longitude": -7.985296}
+{"merchant_id": "M-099", "name": "Épicerie Yasmine 99", "city": "Rabat", "category": "épicerie", "latitude": 34.059216, "longitude": -6.785834}
+{"merchant_id": "M-100", "name": "Supérette Riad 100", "city": "Casablanca", "category": "épicerie", "latitude": 33.594382, "longitude": -7.534819}
+{"merchant_id": "M-101", "name": "Café Riad 101", "city": "Tanger", "category": "restauration", "latitude": 35.782374, "longitude": -5.818731}
+{"merchant_id": "M-102", "name": "Épicerie Yasmine 102", "city": "Agadir", "category": "épicerie", "latitude": 30.485861, "longitude": -9.564184}
+{"merchant_id": "M-103", "name": "Snack Al Amal 103", "city": "Marrakech", "category": "restauration", "latitude": 31.630215, "longitude": -8.000152}
+{"merchant_id": "M-104", "name": "Pharmacie Andalous 104", "city": "Meknes", "category": "pharmacie", "latitude": 33.948795, "longitude": -5.53103}
+{"merchant_id": "M-105", "name": "Parapharmacie Annour 105", "city": "Tanger", "category": "pharmacie", "latitude": 35.787555, "longitude": -5.778143}
+{"merchant_id": "M-106", "name": "Mini Market Medina 106", "city": "Agadir", "category": "épicerie", "latitude": 30.420069, "longitude": -9.570377}
+{"merchant_id": "M-107", "name": "Épicerie Al Baraka 107", "city": "Meknes", "category": "épicerie", "latitude": 33.939296, "longitude": -5.578036}
+{"merchant_id": "M-108", "name": "Grill Zitoun 108", "city": "Fes", "category": "restauration", "latitude": 33.961544, "longitude": -4.965686}
+{"merchant_id": "M-109", "name": "Supérette Zitoun 109", "city": "Casablanca", "category": "épicerie", "latitude": 33.546659, "longitude": -7.578261}
+{"merchant_id": "M-110", "name": "Store Al Amal 110", "city": "Fes", "category": "e-commerce", "latitude": 33.987063, "longitude": -5.019029}
+{"merchant_id": "M-111", "name": "Station-service Assafa 111", "city": "Casablanca", "category": "carburant", "latitude": 33.598521, "longitude": -7.596019}
+{"merchant_id": "M-112", "name": "Mini Market Al Fath 112", "city": "Rabat", "category": "épicerie", "latitude": 33.990097, "longitude": -6.821925}
+{"merchant_id": "M-113", "name": "Snack Andalous 113", "city": "Fes", "category": "restauration", "latitude": 34.077696, "longitude": -5.001753}
+{"merchant_id": "M-114", "name": "Snack Al Baraka 114", "city": "Marrakech", "category": "restauration", "latitude": 31.597165, "longitude": -7.954546}
+{"merchant_id": "M-115", "name": "Restaurant Essalam 115", "city": "Agadir", "category": "restauration", "latitude": 30.393766, "longitude": -9.599996}
+{"merchant_id": "M-116", "name": "Phone Shop Riad 116", "city": "Tetouan", "category": "télécom", "latitude": 35.55246, "longitude": -5.416337}
+{"merchant_id": "M-117", "name": "Hanout Al Baraka 117", "city": "Casablanca", "category": "épicerie", "latitude": 33.514798, "longitude": -7.585704}
+{"merchant_id": "M-118", "name": "Supérette Al Fath 118", "city": "Tetouan", "category": "épicerie", "latitude": 35.631791, "longitude": -5.351856}
+{"merchant_id": "M-119", "name": "Télécom Riad 119", "city": "Casablanca", "category": "télécom", "latitude": 33.547221, "longitude": -7.592354}
+{"merchant_id": "M-120", "name": "Snack Majorelle 120", "city": "Kenitra", "category": "restauration", "latitude": 34.258328, "longitude": -6.541546}
+{"merchant_id": "M-121", "name": "Café Annour 121", "city": "Casablanca", "category": "restauration", "latitude": 33.531004, "longitude": -7.582259}
+{"merchant_id": "M-122", "name": "Café Oasis 122", "city": "Tetouan", "category": "restauration", "latitude": 35.610233, "longitude": -5.355642}
+{"merchant_id": "M-123", "name": "Parapharmacie Medina 123", "city": "Casablanca", "category": "pharmacie", "latitude": 33.622121, "longitude": -7.614118}
+{"merchant_id": "M-124", "name": "Carburants Riad 124", "city": "Marrakech", "category": "carburant", "latitude": 31.576728, "longitude": -7.925887}
+{"merchant_id": "M-125", "name": "Hanout Al Baraka 125", "city": "Agadir", "category": "épicerie", "latitude": 30.447051, "longitude": -9.639253}
+{"merchant_id": "M-126", "name": "Épicerie Andalous 126", "city": "Casablanca", "category": "épicerie", "latitude": 33.56716, "longitude": -7.578543}
+{"merchant_id": "M-127", "name": "Supérette Al Fath 127", "city": "Casablanca", "category": "épicerie", "latitude": 33.616253, "longitude": -7.641258}
+{"merchant_id": "M-128", "name": "Hanout Andalous 128", "city": "Casablanca", "category": "épicerie", "latitude": 33.526873, "longitude": -7.622823}
+{"merchant_id": "M-129", "name": "Hanout Al Amal 129", "city": "Casablanca", "category": "épicerie", "latitude": 33.520257, "longitude": -7.554685}
+{"merchant_id": "M-130", "name": "Station-service Medina 130", "city": "Meknes", "category": "carburant", "latitude": 33.848422, "longitude": -5.524659}
+{"merchant_id": "M-131", "name": "Phone Shop Oasis 131", "city": "Kenitra", "category": "télécom", "latitude": 34.260255, "longitude": -6.630547}
+{"merchant_id": "M-132", "name": "Supérette Riad 132", "city": "Marrakech", "category": "épicerie", "latitude": 31.599544, "longitude": -8.030141}
+{"merchant_id": "M-133", "name": "Shop Yasmine 133", "city": "Meknes", "category": "e-commerce", "latitude": 33.914174, "longitude": -5.574959}
+{"merchant_id": "M-134", "name": "Mini Market Oasis 134", "city": "Agadir", "category": "épicerie", "latitude": 30.445981, "longitude": -9.548171}
+{"merchant_id": "M-135", "name": "Mini Market Al Amal 135", "city": "Fes", "category": "épicerie", "latitude": 34.014501, "longitude": -5.018798}
+{"merchant_id": "M-136", "name": "Restaurant Zitoun 136", "city": "Casablanca", "category": "restauration", "latitude": 33.562497, "longitude": -7.590344}
+{"merchant_id": "M-137", "name": "Phone Shop Atlas 137", "city": "Rabat", "category": "télécom", "latitude": 34.015479, "longitude": -6.863858}
+{"merchant_id": "M-138", "name": "Grill Majorelle 138", "city": "Tetouan", "category": "restauration", "latitude": 35.580252, "longitude": -5.309826}
+{"merchant_id": "M-139", "name": "Recharge Atlas 139", "city": "Fes", "category": "télécom", "latitude": 33.98061, "longitude": -5.024386}
+{"merchant_id": "M-140", "name": "Télécom Essalam 140", "city": "Fes", "category": "télécom", "latitude": 33.990147, "longitude": -5.052078}
+{"merchant_id": "M-141", "name": "Mini Market Al Amal 141", "city": "Oujda", "category": "épicerie", "latitude": 34.624864, "longitude": -1.892997}
+{"merchant_id": "M-142", "name": "Parapharmacie Oasis 142", "city": "Tanger", "category": "pharmacie", "latitude": 35.701141, "longitude": -5.845041}
+{"merchant_id": "M-143", "name": "Épicerie Medina 143", "city": "Meknes", "category": "épicerie", "latitude": 33.947147, "longitude": -5.529575}
+{"merchant_id": "M-144", "name": "Supérette Oasis 144", "city": "Kenitra", "category": "épicerie", "latitude": 34.285649, "longitude": -6.590341}
+{"merchant_id": "M-145", "name": "Grill Oasis 145", "city": "Marrakech", "category": "restauration", "latitude": 31.586857, "longitude": -8.018227}
+{"merchant_id": "M-146", "name": "Station Majorelle 146", "city": "Agadir", "category": "carburant", "latitude": 30.376177, "longitude": -9.565379}
+{"merchant_id": "M-147", "name": "Parapharmacie Majorelle 147", "city": "Rabat", "category": "pharmacie", "latitude": 33.961208, "longitude": -6.814474}
+{"merchant_id": "M-148", "name": "Parapharmacie Majorelle 148", "city": "Fes", "category": "pharmacie", "latitude": 33.975931, "longitude": -5.00317}
+{"merchant_id": "M-149", "name": "Grill Medina 149", "city": "Fes", "category": "restauration", "latitude": 34.070042, "longitude": -4.963448}
+{"merchant_id": "M-150", "name": "Boutique Web Essalam 150", "city": "Casablanca", "category": "e-commerce", "latitude": 33.615822, "longitude": -7.600507}
+{"merchant_id": "M-151", "name": "Grill Andalous 151", "city": "Marrakech", "category": "restauration", "latitude": 31.68811, "longitude": -7.946013}
+{"merchant_id": "M-152", "name": "Télécom Annour 152", "city": "Casablanca", "category": "télécom", "latitude": 33.573375, "longitude": -7.578978}
+{"merchant_id": "M-153", "name": "Parapharmacie Al Amal 153", "city": "Meknes", "category": "pharmacie", "latitude": 33.896614, "longitude": -5.552469}
+{"merchant_id": "M-154", "name": "Phone Shop Annour 154", "city": "Rabat", "category": "télécom", "latitude": 33.969879, "longitude": -6.807817}
+{"merchant_id": "M-155", "name": "Mini Market Assafa 155", "city": "Fes", "category": "épicerie", "latitude": 33.967738, "longitude": -5.028372}
+{"merchant_id": "M-156", "name": "Recharge Assafa 156", "city": "Marrakech", "category": "télécom", "latitude": 31.655746, "longitude": -7.949972}
+{"merchant_id": "M-157", "name": "Pharmacie Essalam 157", "city": "Casablanca", "category": "pharmacie", "latitude": 33.588839, "longitude": -7.539289}
+{"merchant_id": "M-158", "name": "Boutique Web Al Amal 158", "city": "Agadir", "category": "e-commerce", "latitude": 30.459044, "longitude": -9.573633}
+{"merchant_id": "M-159", "name": "Supérette Bouregreg 159", "city": "Casablanca", "category": "épicerie", "latitude": 33.516574, "longitude": -7.610875}
+{"merchant_id": "M-160", "name": "Mini Market Annour 160", "city": "Rabat", "category": "épicerie", "latitude": 33.990204, "longitude": -6.852154}
+{"merchant_id": "M-161", "name": "Télécom Al Amal 161", "city": "Casablanca", "category": "télécom", "latitude": 33.586239, "longitude": -7.603895}
+{"merchant_id": "M-162", "name": "Phone Shop Annour 162", "city": "Marrakech", "category": "télécom", "latitude": 31.597363, "longitude": -7.964551}
+{"merchant_id": "M-163", "name": "Grill Bouregreg 163", "city": "Tanger", "category": "restauration", "latitude": 35.734016, "longitude": -5.828408}
+{"merchant_id": "M-164", "name": "Supérette Assafa 164", "city": "Kenitra", "category": "épicerie", "latitude": 34.316443, "longitude": -6.557362}
+{"merchant_id": "M-165", "name": "Grill Majorelle 165", "city": "Rabat", "category": "restauration", "latitude": 34.018885, "longitude": -6.873135}
+{"merchant_id": "M-166", "name": "Carburants Al Baraka 166", "city": "Fes", "category": "carburant", "latitude": 33.960733, "longitude": -4.968195}
+{"merchant_id": "M-167", "name": "Café Bouregreg 167", "city": "Casablanca", "category": "restauration", "latitude": 33.585869, "longitude": -7.590193}
+{"merchant_id": "M-168", "name": "Store Riad 168", "city": "Rabat", "category": "e-commerce", "latitude": 34.057132, "longitude": -6.875319}
+{"merchant_id": "M-169", "name": "Hanout Assafa 169", "city": "Casablanca", "category": "épicerie", "latitude": 33.52476, "longitude": -7.574505}
+{"merchant_id": "M-170", "name": "Épicerie Riad 170", "city": "Agadir", "category": "épicerie", "latitude": 30.411583, "longitude": -9.642331}
+{"merchant_id": "M-171", "name": "Boutique Web Annour 171", "city": "Rabat", "category": "e-commerce", "latitude": 33.984995, "longitude": -6.807218}
+{"merchant_id": "M-172", "name": "Parapharmacie Majorelle 172", "city": "Rabat", "category": "pharmacie", "latitude": 33.980645, "longitude": -6.791914}
+{"merchant_id": "M-173", "name": "Market Online Al Fath 173", "city": "Kenitra", "category": "e-commerce", "latitude": 34.305448, "longitude": -6.543692}
+{"merchant_id": "M-174", "name": "Restaurant Majorelle 174", "city": "Casablanca", "category": "restauration", "latitude": 33.594259, "longitude": -7.568871}
+{"merchant_id": "M-175", "name": "Snack Al Amal 175", "city": "Meknes", "category": "restauration", "latitude": 33.928382, "longitude": -5.60563}
+{"merchant_id": "M-176", "name": "Carburants Al Fath 176", "city": "Marrakech", "category": "carburant", "latitude": 31.650181, "longitude": -7.970953}
+{"merchant_id": "M-177", "name": "Pharmacie Assafa 177", "city": "Kenitra", "category": "pharmacie", "latitude": 34.229059, "longitude": -6.637197}
+{"merchant_id": "M-178", "name": "Store Assafa 178", "city": "Fes", "category": "e-commerce", "latitude": 33.965686, "longitude": -4.968937}
+{"merchant_id": "M-179", "name": "Boutique Web Al Amal 179", "city": "Rabat", "category": "e-commerce", "latitude": 33.977673, "longitude": -6.788049}
+{"merchant_id": "M-180", "name": "Café Essalam 180", "city": "Marrakech", "category": "restauration", "latitude": 31.675971, "longitude": -8.02482}
+{"merchant_id": "M-181", "name": "Grill Riad 181", "city": "Tanger", "category": "restauration", "latitude": 35.788572, "longitude": -5.875457}
+{"merchant_id": "M-182", "name": "Grill Riad 182", "city": "Casablanca", "category": "restauration", "latitude": 33.562074, "longitude": -7.535617}
+{"merchant_id": "M-183", "name": "Mini Market Medina 183", "city": "Rabat", "category": "épicerie", "latitude": 34.074967, "longitude": -6.798946}
+{"merchant_id": "M-184", "name": "Supérette Atlas 184", "city": "Tanger", "category": "épicerie", "latitude": 35.747277, "longitude": -5.871223}
+{"merchant_id": "M-185", "name": "Mini Market Al Amal 185", "city": "Meknes", "category": "épicerie", "latitude": 33.913032, "longitude": -5.530295}
+{"merchant_id": "M-186", "name": "Station-service Essalam 186", "city": "Casablanca", "category": "carburant", "latitude": 33.631759, "longitude": -7.555363}
+{"merchant_id": "M-187", "name": "Hanout Riad 187", "city": "Meknes", "category": "épicerie", "latitude": 33.859414, "longitude": -5.502937}
+{"merchant_id": "M-188", "name": "Café Al Baraka 188", "city": "Casablanca", "category": "restauration", "latitude": 33.616109, "longitude": -7.632437}
+{"merchant_id": "M-189", "name": "Hanout Al Amal 189", "city": "Casablanca", "category": "épicerie", "latitude": 33.592427, "longitude": -7.646706}
+{"merchant_id": "M-190", "name": "Hanout Riad 190", "city": "Agadir", "category": "épicerie", "latitude": 30.406653, "longitude": -9.63719}
+{"merchant_id": "M-191", "name": "Épicerie Al Fath 191", "city": "Agadir", "category": "épicerie", "latitude": 30.375427, "longitude": -9.604307}
+{"merchant_id": "M-192", "name": "Grill Oasis 192", "city": "Fes", "category": "restauration", "latitude": 33.984686, "longitude": -4.993987}
+{"merchant_id": "M-193", "name": "Phone Shop Oasis 193", "city": "Oujda", "category": "télécom", "latitude": 34.657596, "longitude": -1.891399}
+{"merchant_id": "M-194", "name": "Mini Market Andalous 194", "city": "Tetouan", "category": "épicerie", "latitude": 35.600832, "longitude": -5.369568}
+{"merchant_id": "M-195", "name": "Shop Zitoun 195", "city": "Casablanca", "category": "e-commerce", "latitude": 33.586096, "longitude": -7.641918}
+{"merchant_id": "M-196", "name": "Supérette Andalous 196", "city": "Fes", "category": "épicerie", "latitude": 34.077455, "longitude": -5.004133}
+{"merchant_id": "M-197", "name": "Café Yasmine 197", "city": "Fes", "category": "restauration", "latitude": 34.042314, "longitude": -4.965465}
+{"merchant_id": "M-198", "name": "Phone Shop Majorelle 198", "city": "Agadir", "category": "télécom", "latitude": 30.393603, "longitude": -9.603913}
+{"merchant_id": "M-199", "name": "Mini Market Andalous 199", "city": "Rabat", "category": "épicerie", "latitude": 34.010819, "longitude": -6.89019}
+{"merchant_id": "M-200", "name": "Snack Annour 200", "city": "Tanger", "category": "restauration", "latitude": 35.781919, "longitude": -5.837088}
+{"merchant_id": "M-201", "name": "Mini Market Al Amal 201", "city": "Casablanca", "category": "épicerie", "latitude": 33.602451, "longitude": -7.605082}
+{"merchant_id": "M-202", "name": "Supérette Assafa 202", "city": "Casablanca", "category": "épicerie", "latitude": 33.527768, "longitude": -7.607368}
+{"merchant_id": "M-203", "name": "Phone Shop Atlas 203", "city": "Agadir", "category": "télécom", "latitude": 30.484008, "longitude": -9.586051}
+{"merchant_id": "M-204", "name": "Restaurant Annour 204", "city": "Fes", "category": "restauration", "latitude": 34.036908, "longitude": -5.040891}
+{"merchant_id": "M-205", "name": "Supérette Al Amal 205", "city": "Meknes", "category": "épicerie", "latitude": 33.925013, "longitude": -5.538408}
+{"merchant_id": "M-206", "name": "Pharmacie Riad 206", "city": "Meknes", "category": "pharmacie", "latitude": 33.94499, "longitude": -5.507765}
+{"merchant_id": "M-207", "name": "Supérette Bouregreg 207", "city": "Casablanca", "category": "épicerie", "latitude": 33.553879, "longitude": -7.649067}
+{"merchant_id": "M-208", "name": "Parapharmacie Al Amal 208", "city": "Fes", "category": "pharmacie", "latitude": 33.975125, "longitude": -4.991819}
+{"merchant_id": "M-209", "name": "Hanout Andalous 209", "city": "Agadir", "category": "épicerie", "latitude": 30.41818, "longitude": -9.617192}
+{"merchant_id": "M-210", "name": "Café Bouregreg 210", "city": "Tanger", "category": "restauration", "latitude": 35.705813, "longitude": -5.875111}
+{"merchant_id": "M-211", "name": "Station-service Medina 211", "city": "Tanger", "category": "carburant", "latitude": 35.778933, "longitude": -5.835721}
+{"merchant_id": "M-212", "name": "Café Zitoun 212", "city": "Casablanca", "category": "restauration", "latitude": 33.56469, "longitude": -7.61581}
+{"merchant_id": "M-213", "name": "Phone Shop Al Baraka 213", "city": "Marrakech", "category": "télécom", "latitude": 31.57495, "longitude": -7.993668}
+{"merchant_id": "M-214", "name": "Station-service Essalam 214", "city": "Casablanca", "category": "carburant", "latitude": 33.605182, "longitude": -7.558101}
+{"merchant_id": "M-215", "name": "Mini Market Al Fath 215", "city": "Casablanca", "category": "épicerie", "latitude": 33.564779, "longitude": -7.634298}
+{"merchant_id": "M-216", "name": "Carburants Majorelle 216", "city": "Casablanca", "category": "carburant", "latitude": 33.593266, "longitude": -7.6073}
+{"merchant_id": "M-217", "name": "Grill Atlas 217", "city": "Agadir", "category": "restauration", "latitude": 30.422971, "longitude": -9.648756}
+{"merchant_id": "M-218", "name": "Grill Al Fath 218", "city": "Marrakech", "category": "restauration", "latitude": 31.646317, "longitude": -8.006358}
+{"merchant_id": "M-219", "name": "Restaurant Yasmine 219", "city": "Kenitra", "category": "restauration", "latitude": 34.314714, "longitude": -6.584988}
+{"merchant_id": "M-220", "name": "Recharge Majorelle 220", "city": "Rabat", "category": "télécom", "latitude": 33.973604, "longitude": -6.849319}
+{"merchant_id": "M-221", "name": "Snack Al Fath 221", "city": "Casablanca", "category": "restauration", "latitude": 33.553842, "longitude": -7.609832}
+{"merchant_id": "M-222", "name": "Épicerie Oasis 222", "city": "Marrakech", "category": "épicerie", "latitude": 31.630694, "longitude": -7.932389}
+{"merchant_id": "M-223", "name": "Restaurant Essalam 223", "city": "Tanger", "category": "restauration", "latitude": 35.711837, "longitude": -5.863284}
+{"merchant_id": "M-224", "name": "Épicerie Annour 224", "city": "Casablanca", "category": "épicerie", "latitude": 33.627255, "longitude": -7.574446}
+{"merchant_id": "M-225", "name": "Grill Assafa 225", "city": "Fes", "category": "restauration", "latitude": 34.068999, "longitude": -5.000061}
+{"merchant_id": "M-226", "name": "Carburants Zitoun 226", "city": "Fes", "category": "carburant", "latitude": 33.976215, "longitude": -5.059606}
+{"merchant_id": "M-227", "name": "Snack Riad 227", "city": "Rabat", "category": "restauration", "latitude": 33.967641, "longitude": -6.84072}
+{"merchant_id": "M-228", "name": "Café Zitoun 228", "city": "Marrakech", "category": "restauration", "latitude": 31.669304, "longitude": -8.031892}
+{"merchant_id": "M-229", "name": "Parapharmacie Medina 229", "city": "Meknes", "category": "pharmacie", "latitude": 33.90314, "longitude": -5.492792}
+{"merchant_id": "M-230", "name": "Phone Shop Assafa 230", "city": "Casablanca", "category": "télécom", "latitude": 33.535689, "longitude": -7.577199}
+{"merchant_id": "M-231", "name": "Station-service Al Amal 231", "city": "Kenitra", "category": "carburant", "latitude": 34.298316, "longitude": -6.539715}
+{"merchant_id": "M-232", "name": "Store Atlas 232", "city": "Casablanca", "category": "e-commerce", "latitude": 33.542829, "longitude": -7.597269}
+{"merchant_id": "M-233", "name": "Restaurant Zitoun 233", "city": "Marrakech", "category": "restauration", "latitude": 31.614242, "longitude": -8.007153}
+{"merchant_id": "M-234", "name": "Café Yasmine 234", "city": "Rabat", "category": "restauration", "latitude": 34.036606, "longitude": -6.861442}
+{"merchant_id": "M-235", "name": "Grill Al Baraka 235", "city": "Fes", "category": "restauration", "latitude": 33.988339, "longitude": -4.965612}
+{"merchant_id": "M-236", "name": "Store Zitoun 236", "city": "Fes", "category": "e-commerce", "latitude": 33.96788, "longitude": -4.988167}
+{"merchant_id": "M-237", "name": "Boutique Web Annour 237", "city": "Rabat", "category": "e-commerce", "latitude": 34.032305, "longitude": -6.78904}
+{"merchant_id": "M-238", "name": "Snack Majorelle 238", "city": "Rabat", "category": "restauration", "latitude": 33.976235, "longitude": -6.81726}
+{"merchant_id": "M-239", "name": "Shop Assafa 239", "city": "Tetouan", "category": "e-commerce", "latitude": 35.598955, "longitude": -5.367381}
+{"merchant_id": "M-240", "name": "Hanout Zitoun 240", "city": "Rabat", "category": "épicerie", "latitude": 34.07462, "longitude": -6.843247}
+{"merchant_id": "M-241", "name": "Épicerie Al Baraka 241", "city": "Casablanca", "category": "épicerie", "latitude": 33.614431, "longitude": -7.637663}
+{"merchant_id": "M-242", "name": "Phone Shop Atlas 242", "city": "Meknes", "category": "télécom", "latitude": 33.912932, "longitude": -5.502133}
+{"merchant_id": "M-243", "name": "Station Annour 243", "city": "Fes", "category": "carburant", "latitude": 33.979802, "longitude": -4.984659}
+{"merchant_id": "M-244", "name": "Carburants Medina 244", "city": "Oujda", "category": "carburant", "latitude": 34.626643, "longitude": -1.924884}
+{"merchant_id": "M-245", "name": "Phone Shop Al Baraka 245", "city": "Kenitra", "category": "télécom", "latitude": 34.291287, "longitude": -6.546144}
+{"merchant_id": "M-246", "name": "Mini Market Bouregreg 246", "city": "Casablanca", "category": "épicerie", "latitude": 33.613314, "longitude": -7.605659}
+{"merchant_id": "M-247", "name": "Boutique Web Yasmine 247", "city": "Tetouan", "category": "e-commerce", "latitude": 35.552313, "longitude": -5.382575}
+{"merchant_id": "M-248", "name": "Station Yasmine 248", "city": "Kenitra", "category": "carburant", "latitude": 34.27356, "longitude": -6.53544}
+{"merchant_id": "M-249", "name": "Supérette Oasis 249", "city": "Marrakech", "category": "épicerie", "latitude": 31.681615, "longitude": -7.955732}
+{"merchant_id": "M-250", "name": "Station Yasmine 250", "city": "Casablanca", "category": "carburant", "latitude": 33.532337, "longitude": -7.595882}
+{"merchant_id": "M-251", "name": "Station Bouregreg 251", "city": "Meknes", "category": "carburant", "latitude": 33.860145, "longitude": -5.553165}
+{"merchant_id": "M-252", "name": "Café Andalous 252", "city": "Casablanca", "category": "restauration", "latitude": 33.573341, "longitude": -7.621507}
+{"merchant_id": "M-253", "name": "Shop Zitoun 253", "city": "Rabat", "category": "e-commerce", "latitude": 34.072599, "longitude": -6.800899}
+{"merchant_id": "M-254", "name": "Télécom Atlas 254", "city": "Agadir", "category": "télécom", "latitude": 30.402226, "longitude": -9.558529}
+{"merchant_id": "M-255", "name": "Phone Shop Medina 255", "city": "Casablanca", "category": "télécom", "latitude": 33.566932, "longitude": -7.64917}
+{"merchant_id": "M-256", "name": "Hanout Oasis 256", "city": "Casablanca", "category": "épicerie", "latitude": 33.625927, "longitude": -7.576734}
+{"merchant_id": "M-257", "name": "Restaurant Al Baraka 257", "city": "Agadir", "category": "restauration", "latitude": 30.382422, "longitude": -9.629487}
+{"merchant_id": "M-258", "name": "Station Al Amal 258", "city": "Fes", "category": "carburant", "latitude": 34.058503, "longitude": -5.00782}
+{"merchant_id": "M-259", "name": "Carburants Essalam 259", "city": "Fes", "category": "carburant", "latitude": 34.044325, "longitude": -5.032847}
+{"merchant_id": "M-260", "name": "Mini Market Annour 260", "city": "Rabat", "category": "épicerie", "latitude": 34.040625, "longitude": -6.891326}
+{"merchant_id": "M-261", "name": "Shop Andalous 261", "city": "Casablanca", "category": "e-commerce", "latitude": 33.6179, "longitude": -7.644576}
+{"merchant_id": "M-262", "name": "Café Zitoun 262", "city": "Rabat", "category": "restauration", "latitude": 34.055522, "longitude": -6.860224}
+{"merchant_id": "M-263", "name": "Phone Shop Al Fath 263", "city": "Fes", "category": "télécom", "latitude": 34.048901, "longitude": -5.051791}
+{"merchant_id": "M-264", "name": "Restaurant Majorelle 264", "city": "Rabat", "category": "restauration", "latitude": 34.054397, "longitude": -6.845845}
+{"merchant_id": "M-265", "name": "Télécom Al Amal 265", "city": "Fes", "category": "télécom", "latitude": 34.044025, "longitude": -4.954567}
+{"merchant_id": "M-266", "name": "Hanout Bouregreg 266", "city": "Casablanca", "category": "épicerie", "latitude": 33.518129, "longitude": -7.537795}
+{"merchant_id": "M-267", "name": "Carburants Medina 267", "city": "Tetouan", "category": "carburant", "latitude": 35.548898, "longitude": -5.338005}
+{"merchant_id": "M-268", "name": "Épicerie Majorelle 268", "city": "Rabat", "category": "épicerie", "latitude": 34.039588, "longitude": -6.868814}
+{"merchant_id": "M-269", "name": "Parapharmacie Al Fath 269", "city": "Marrakech", "category": "pharmacie", "latitude": 31.622268, "longitude": -7.926323}
+{"merchant_id": "M-270", "name": "Grill Zitoun 270", "city": "Casablanca", "category": "restauration", "latitude": 33.624017, "longitude": -7.587487}
+{"merchant_id": "M-271", "name": "Pharmacie Andalous 271", "city": "Tanger", "category": "pharmacie", "latitude": 35.771794, "longitude": -5.795319}
+{"merchant_id": "M-272", "name": "Station Zitoun 272", "city": "Rabat", "category": "carburant", "latitude": 34.04021, "longitude": -6.86482}
+{"merchant_id": "M-273", "name": "Carburants Medina 273", "city": "Marrakech", "category": "carburant", "latitude": 31.611686, "longitude": -8.036017}
+{"merchant_id": "M-274", "name": "Parapharmacie Al Baraka 274", "city": "Rabat", "category": "pharmacie", "latitude": 34.037636, "longitude": -6.806623}
+{"merchant_id": "M-275", "name": "Mini Market Zitoun 275", "city": "Tanger", "category": "épicerie", "latitude": 35.76107, "longitude": -5.804012}
+{"merchant_id": "M-276", "name": "Mini Market Atlas 276", "city": "Casablanca", "category": "épicerie", "latitude": 33.528248, "longitude": -7.621481}
+{"merchant_id": "M-277", "name": "Phone Shop Atlas 277", "city": "Rabat", "category": "télécom", "latitude": 34.033511, "longitude": -6.820113}
+{"merchant_id": "M-278", "name": "Shop Riad 278", "city": "Rabat", "category": "e-commerce", "latitude": 33.977423, "longitude": -6.857566}
+{"merchant_id": "M-279", "name": "Café Atlas 279", "city": "Casablanca", "category": "restauration", "latitude": 33.601381, "longitude": -7.589915}
+{"merchant_id": "M-280", "name": "Snack Yasmine 280", "city": "Fes", "category": "restauration", "latitude": 33.989335, "longitude": -5.014247}
+{"merchant_id": "M-281", "name": "Boutique Web Essalam 281", "city": "Rabat", "category": "e-commerce", "latitude": 33.975616, "longitude": -6.799261}
+{"merchant_id": "M-282", "name": "Grill Al Amal 282", "city": "Oujda", "category": "restauration", "latitude": 34.718662, "longitude": -1.852493}
+{"merchant_id": "M-283", "name": "Shop Oasis 283", "city": "Tanger", "category": "e-commerce", "latitude": 35.764561, "longitude": -5.78704}
+{"merchant_id": "M-284", "name": "Pharmacie Yasmine 284", "city": "Tanger", "category": "pharmacie", "latitude": 35.742879, "longitude": -5.867091}
+{"merchant_id": "M-285", "name": "Store Yasmine 285", "city": "Agadir", "category": "e-commerce", "latitude": 30.427083, "longitude": -9.614792}
+{"merchant_id": "M-286", "name": "Carburants Annour 286", "city": "Marrakech", "category": "carburant", "latitude": 31.642934, "longitude": -8.030754}
+{"merchant_id": "M-287", "name": "Grill Oasis 287", "city": "Tetouan", "category": "restauration", "latitude": 35.567795, "longitude": -5.379268}
+{"merchant_id": "M-288", "name": "Station-service Assafa 288", "city": "Casablanca", "category": "carburant", "latitude": 33.522, "longitude": -7.5939}
+{"merchant_id": "M-289", "name": "Carburants Assafa 289", "city": "Casablanca", "category": "carburant", "latitude": 33.583634, "longitude": -7.557666}
+{"merchant_id": "M-290", "name": "Épicerie Majorelle 290", "city": "Marrakech", "category": "épicerie", "latitude": 31.584399, "longitude": -8.022738}
+{"merchant_id": "M-291", "name": "Hanout Zitoun 291", "city": "Rabat", "category": "épicerie", "latitude": 34.074598, "longitude": -6.839332}
+{"merchant_id": "M-292", "name": "Hanout Assafa 292", "city": "Casablanca", "category": "épicerie", "latitude": 33.627862, "longitude": -7.616866}
+{"merchant_id": "M-293", "name": "Station Oasis 293", "city": "Fes", "category": "carburant", "latitude": 34.035018, "longitude": -4.996783}
+{"merchant_id": "M-294", "name": "Carburants Al Fath 294", "city": "Casablanca", "category": "carburant", "latitude": 33.62134, "longitude": -7.609286}
+{"merchant_id": "M-295", "name": "Shop Al Amal 295", "city": "Casablanca", "category": "e-commerce", "latitude": 33.518555, "longitude": -7.572826}
+{"merchant_id": "M-296", "name": "Carburants Andalous 296", "city": "Tanger", "category": "carburant", "latitude": 35.773673, "longitude": -5.890366}
+{"merchant_id": "M-297", "name": "Market Online Medina 297", "city": "Fes", "category": "e-commerce", "latitude": 33.987485, "longitude": -4.970918}
+{"merchant_id": "M-298", "name": "Café Annour 298", "city": "Marrakech", "category": "restauration", "latitude": 31.622253, "longitude": -7.98299}
+{"merchant_id": "M-299", "name": "Supérette Majorelle 299", "city": "Fes", "category": "épicerie", "latitude": 34.044304, "longitude": -4.979696}
+{"merchant_id": "M-300", "name": "Pharmacie Yasmine 300", "city": "Tetouan", "category": "pharmacie", "latitude": 35.562965, "longitude": -5.361002}
