@@ -1,0 +1,8 @@
+# Kafka : fin du topic (offset du prochain message) par partition
+transactions:0:16866
+transactions:1:16580
+transactions:2:16856
+
+# Spark : dernière position enregistrée dans le checkpoint Silver
+{"transactions":{"2":16639,"1":16387,"0":16652}}
+# kafka-consumer-groups.sh --all-groups --describe (vide : Spark ne valide pas ses offsets dans Kafka)
