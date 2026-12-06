@@ -1,0 +1,31 @@
+=== Graphe : 6772 sommets, 17796 aretes
+
+=== Top 8 degres entrants (qui recoit le plus de liens)
+M-274      commercant     60
+M-237      commercant     60
+M-032      commercant     58
+M-281      commercant     58
+M-091      commercant     58
+M-193      commercant     56
+M-002      commercant     54
+M-037      commercant     53
+
+=== Composantes connexes P2P : 321 groupes
+Repartition des tailles (taille -> nombre de groupes) :
+     1 wallets ->   274 groupes
+     2 wallets ->    35 groupes
+     3 wallets ->     9 groupes
+     4 wallets ->     2 groupes
+  2677 wallets ->     1 groupes
+
+=== Top 8 PageRank P2P
+W-90058       21.82
+W-90057       19.78
+W-90059       16.23
+W-10057        5.48
+W-12036        5.26
+W-12258        5.18
+W-12673        5.11
+W-10809        5.08
+
+Exports : graphx_pagerank, graphx_composantes
