@@ -1,0 +1,31 @@
+# mc ls --recursive local/lake/  (extrait : 3 fichiers par dossier)
+[2026-11-15 18:49:55 UTC]  11MiB STANDARD bronze/history/transactions_history.jsonl
+[2026-11-15 18:50:06 UTC]  44KiB STANDARD bronze/referentiel/merchants.json
+[2026-12-22 20:11:29 UTC] 2.1MiB STANDARD bronze/transactions_raw/part-00000-03bb089c-6af7-42bc-8ae2-97dc0352cf32-c000.json
+[2026-12-22 20:39:50 UTC] 3.3MiB STANDARD bronze/transactions_raw/part-00000-4e4e3810-fd40-4466-8774-8499f5a45a09-c000.json
+[2026-12-22 20:11:41 UTC]  15KiB STANDARD bronze/transactions_raw/part-00000-53bbdd2d-dd93-4e02-8f52-c27b47767031-c000.json
+[2026-12-22 20:24:47 UTC]     0B STANDARD gold/graph_analysis/aretes/_SUCCESS
+[2026-12-22 20:24:44 UTC]  13KiB STANDARD gold/graph_analysis/aretes/part-00000-50de068d-4d6a-44d6-84a8-124fddd05bc8-c000.snappy.parquet
+[2026-12-22 20:24:44 UTC]  14KiB STANDARD gold/graph_analysis/aretes/part-00001-50de068d-4d6a-44d6-84a8-124fddd05bc8-c000.snappy.parquet
+[2026-12-22 20:31:49 UTC] 4.2KiB STANDARD gold/kpi_city_10min/_delta_log/00000000000000000000.crc
+[2026-12-22 20:31:46 UTC] 4.5KiB STANDARD gold/kpi_city_10min/_delta_log/00000000000000000000.json
+[2026-12-22 20:32:20 UTC] 4.2KiB STANDARD gold/kpi_city_10min/_delta_log/00000000000000000001.crc
+[2026-12-22 20:33:12 UTC] 4.5KiB STANDARD silver/transactions_clean/city=Agadir/event_date=2026-12-22/part-00002-020c5756-1030-4704-aa3f-4796040a1df5.c000.snappy.parquet
+[2026-12-22 20:37:22 UTC] 4.5KiB STANDARD silver/transactions_clean/city=Agadir/event_date=2026-12-22/part-00002-27ecc767-ea6b-499b-beb2-a0f2dd9d8d26.c000.snappy.parquet
+[2026-12-22 20:36:44 UTC] 8.5KiB STANDARD silver/transactions_clean/city=Agadir/event_date=2026-12-22/part-00002-4204449e-1375-441e-9ca7-095237830881.c000.snappy.parquet
+[2026-11-15 19:30:16 UTC]     0B STANDARD silver/transactions_history/_SUCCESS
+[2026-11-15 19:30:11 UTC]  38KiB STANDARD silver/transactions_history/city=Agadir/part-00000-f1e268f7-f55e-4069-9cb8-e9cb5bdb26e5.c000.snappy.parquet
+[2026-11-15 19:30:13 UTC]  39KiB STANDARD silver/transactions_history/city=Agadir/part-00001-f1e268f7-f55e-4069-9cb8-e9cb5bdb26e5.c000.snappy.parquet
+[2026-11-11 01:43:21 UTC]     0B STANDARD tests/partie1/_SUCCESS
+[2026-11-11 01:43:21 UTC]   397B STANDARD tests/partie1/part-00000-c09ae1da-bc52-405b-909a-79afcad36a74-c000.snappy.parquet
+[2026-11-11 01:43:21 UTC]   745B STANDARD tests/partie1/part-00001-c09ae1da-bc52-405b-909a-79afcad36a74-c000.snappy.parquet
+
+# nombre total de fichiers par dossier
+     1  bronze/history
+     1  bronze/referentiel
+    34  bronze/transactions_raw
+    31  gold/graph_analysis
+    61  gold/kpi_city_10min
+   156  silver/transactions_clean
+    31  silver/transactions_history
+     5  tests/partie1

@@ -1,0 +1,33 @@
+# Reprise apres arret
+AVANT l'arrêt : 39338 lignes, 39338 uniques
+Requêtes arrêtées. Le producer continue pendant 2 min...
+Relancées depuis les checkpoints.
+silver batch  11 |  2697 lignes lues
+gold   batch   6 |     0 lignes lues
+silver batch  11 |  2697 lignes lues
+gold   batch   6 |     0 lignes lues
+silver batch  12 |   412 lignes lues
+gold   batch   7 |  3353 lignes lues
+silver batch  13 |   400 lignes lues
+gold   batch   7 |  3353 lignes lues
+APRÈS la reprise : 43183 lignes, 43183 uniques
+Nouvelles lignes : 3845 | doublons : 0
+Dernier fichier d'offsets : 14
+Position par partition Kafka : {'transactions': {'2': 14822, '1': 14689, '0': 14926}}
+
+# DESCRIBE HISTORY
++-------+-------------------+----------------+----------+
+|version|timestamp          |operation       |outputMode|
++-------+-------------------+----------------+----------+
+|8      |2026-12-22 20:37:47|STREAMING UPDATE|Complete  |
+|7      |2026-12-22 20:37:06|STREAMING UPDATE|Complete  |
+|6      |2026-12-22 20:34:29|STREAMING UPDATE|Complete  |
+|5      |2026-12-22 20:34:07|STREAMING UPDATE|Complete  |
+|4      |2026-12-22 20:33:39|STREAMING UPDATE|Complete  |
+|3      |2026-12-22 20:32:58|STREAMING UPDATE|Complete  |
+|2      |2026-12-22 20:32:40|STREAMING UPDATE|Complete  |
+|1      |2026-12-22 20:32:19|STREAMING UPDATE|Complete  |
++-------+-------------------+----------------+----------+
+only showing top 8 rows
+
+Paiements comptés dans la version 0 : 11058 | dans la dernière version : 13355

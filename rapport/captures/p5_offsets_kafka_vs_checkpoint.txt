@@ -1,8 +1,13 @@
-# Kafka : fin du topic (offset du prochain message) par partition
-transactions:0:16866
-transactions:1:16580
-transactions:2:16856
+# Kafka : fin du topic par partition
+transactions:0:20701
+transactions:1:20777
+transactions:2:20732
+# kafka-consumer-groups.sh --all-groups --describe (pendant que Spark tourne)
+# groupe temoin : lit 200 messages puis s arrete
 
-# Spark : dernière position enregistrée dans le checkpoint Silver
-{"transactions":{"2":16639,"1":16387,"0":16652}}
-# kafka-consumer-groups.sh --all-groups --describe (vide : Spark ne valide pas ses offsets dans Kafka)
+Consumer group 'temoin' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+temoin          transactions    1          200             13678           13478           -               -               -
+temoin          transactions    2          0               13798           13798           -               -               -
+temoin          transactions    0          0               13947           13947           -               -               -
