@@ -1,0 +1,9 @@
+gold/graph_analysis/aretes
+gold/graph_analysis/cas_inhabituels/cas=composante_isolee
+gold/graph_analysis/cas_inhabituels/cas=compte_collecteur
+gold/graph_analysis/cas_inhabituels/cas=telephone_partage
+gold/graph_analysis/cas_inhabituels/cas=transfert_circulaire
+gold/graph_analysis/degres_p2p_graphframes
+gold/graph_analysis/graphx_composantes
+gold/graph_analysis/graphx_pagerank
+gold/graph_analysis/sommets

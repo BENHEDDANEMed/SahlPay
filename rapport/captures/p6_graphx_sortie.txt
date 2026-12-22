@@ -1,31 +1,68 @@
-=== Graphe : 6772 sommets, 17796 aretes
+=== Graphe : 6773 sommets, 17796 aretes
 
 === Top 8 degres entrants (qui recoit le plus de liens)
 M-274      commercant     60
-M-237      commercant     60
-M-032      commercant     58
 M-281      commercant     58
 M-091      commercant     58
+M-032      commercant     58
 M-193      commercant     56
 M-002      commercant     54
-M-037      commercant     53
+M-041      commercant     53
 
-=== Composantes connexes P2P : 321 groupes
+=== Top 5 degrees (tous les liens)
+M-274      commercant     60
+M-281      commercant     58
+M-091      commercant     58
+M-032      commercant     58
+=== Composantes connexes P2P : 322 groupes
 Repartition des tailles (taille -> nombre de groupes) :
-     1 wallets ->   274 groupes
+     1 wallets ->   275 groupes
      2 wallets ->    35 groupes
      3 wallets ->     9 groupes
      4 wallets ->     2 groupes
   2677 wallets ->     1 groupes
+=== Composantes isolees (3 a 100 wallets) : 11
++-------+----------------+------------------------------------+
+|entite |detail          |wallets                             |
++-------+----------------+------------------------------------+
+|W-90047|3 wallets isoles|[W-90047, W-90048, W-90049]         |
+|W-10285|4 wallets isoles|[W-10285, W-11218, W-11282, W-12862]|
+|W-90044|3 wallets isoles|[W-90044, W-90045, W-90046]         |
+|W-90050|3 wallets isoles|[W-90050, W-90051, W-90052]         |
+|W-10702|3 wallets isoles|[W-10702, W-10820, W-11896]         |
+|W-90053|4 wallets isoles|[W-90053, W-90054, W-90055, W-90056]|
+|W-10554|3 wallets isoles|[W-10554, W-12270, W-12728]         |
+|W-10862|3 wallets isoles|[W-10862, W-12344, W-12966]         |
+|W-11330|3 wallets isoles|[W-11330, W-11639, W-12679]         |
+|W-11032|3 wallets isoles|[W-11032, W-11800, W-12639]         |
+|W-10433|3 wallets isoles|[W-10433, W-11949, W-12469]         |
++-------+----------------+------------------------------------+
+
+=== Comparaison des degres (virements)
+GraphX      : 2782 wallets en 0.78 s
+GraphFrames : 2782 wallets en 2.55 s
+Wallets avec un degre different : 0
+|     id|in_gx|inDegree|out_gx|outDegree|
++-------+-----+--------+------+---------+
+|W-90057|   42|      42|     0|        0|
+|W-90058|   42|      42|     0|        0|
+|W-90059|   37|      37|     0|        0|
+|W-11203|    7|       7|     1|        1|
+|W-11835|    7|       7|     0|        0|
+|W-10368|    6|       6|     0|        0|
+|W-10422|    6|       6|     1|        1|
+|W-10611|    6|       6|     2|        2|
++-------+-----+--------+------+---------+
+only showing top 8 rows
+
 
 === Top 8 PageRank P2P
-W-90058       21.82
+W-90058       21.83
 W-90057       19.78
 W-90059       16.23
 W-10057        5.48
 W-12036        5.26
-W-12258        5.18
+W-12258        5.19
 W-12673        5.11
 W-10809        5.08
-
 Exports : graphx_pagerank, graphx_composantes
