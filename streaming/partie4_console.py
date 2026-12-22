@@ -1,15 +1,23 @@
-"""Partie 4 - Structured Streaming : comptage en direct par ville et statut (sink console).
+"""Partie 4 - Structured Streaming : affichage en direct (sink console).
 
 Lancer (le producer doit envoyer des evenements dans Kafka en meme temps) :
-    docker compose exec jupyter /opt/spark/bin/spark-submit streaming/partie4_console.py
+    docker compose exec jupyter /opt/spark/bin/spark-submit streaming/partie4_console.py [mode]
+    brut      : le flux brut, une ligne par evenement (outputMode append)
+    complete  : nombre par ville et statut (outputMode complete)
+    watermark : comptage par fenetre de 5 min avec watermark (outputMode update) - defaut
 Arret automatique apres DUREE secondes (ou Ctrl+C).
 """
 from pyspark.sql import SparkSession, functions as F
 from pyspark.sql.types import StructType, StructField, StringType, DoubleType, TimestampType
 
-DUREE = 90  # secondes d'execution, assez pour voir plusieurs micro-batches
+import sys
 
-spark = SparkSession.builder.appName("SahlPay-Partie4-Console").getOrCreate()
+MODE = sys.argv[1] if len(sys.argv) > 1 else "watermark"
+DUREE = 180  # secondes : le demarrage des executeurs prend deja environ 1 min
+
+spark = (SparkSession.builder.appName("SahlPay-Partie4-Console")
+         .config("spark.sql.shuffle.partitions", "4")  # 4 coeurs (200 par defaut = micro-batches trop lents)
+         .getOrCreate())
 spark.sparkContext.setLogLevel("WARN")
 
 # Meme schema qu'en Partie 3
@@ -33,22 +41,34 @@ tx = (brut.select(F.from_json(F.col("value").cast("string"), schema_tx,
                               {"timestampFormat": "yyyy-MM-dd'T'HH:mm:ssX"}).alias("e"))
           .select("e.*"))
 
-# Comptage par fenetre de 5 min, ville et statut.
-# Watermark 10 min : on accepte les evenements en retard de 10 min maximum,
-# ensuite Spark ferme la fenetre et libere la memoire.
-comptage = (tx.withWatermark("event_time", "10 minutes")
-              .groupBy(F.window("event_time", "5 minutes"), "city", "status")
-              .count())
+if MODE == "brut":
+    # flux brut : aucune agregation, donc seulement les nouvelles lignes (append)
+    sortie, mode = tx, "append"
+elif MODE == "complete":
+    # tout le tableau ville x statut est reaffiche a chaque micro-batch
+    sortie, mode = tx.groupBy("city", "status").count().orderBy("city", "status"), "complete"
+else:
+    # Watermark 10 min : on accepte les evenements en retard de 10 min environ,
+    # ensuite Spark ferme la fenetre et libere la memoire.
+    # (en mode complete le watermark ne supprime rien : d'ou le mode update ici)
+    sortie = (tx.withWatermark("event_time", "10 minutes")
+                .groupBy(F.window("event_time", "5 minutes"), "city", "status")
+                .count())
+    mode = "update"
 
 # 3) SINK : la console, toutes les 10 secondes (un micro-batch = un tableau)
-requete = (comptage.writeStream
-           .outputMode("update")          # n'affiche que les lignes qui ont change
+requete = (sortie.writeStream
+           .outputMode(mode)
            .format("console")
            .option("truncate", False)
-           .option("numRows", 15)
+           .option("numRows", 60 if MODE == "complete" else 15)
            .trigger(processingTime="10 seconds")
            .start())
 
 requete.awaitTermination(DUREE)
+if MODE == "watermark":
+    ecartes = sum(op.get("numRowsDroppedByWatermark", 0)
+                  for p in requete.recentProgress for op in p["stateOperators"])
+    print(f"Lignes ecartees par le watermark : {ecartes}")
 requete.stop()
 spark.stop()

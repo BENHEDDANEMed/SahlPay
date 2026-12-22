@@ -1,182 +1,294 @@
-:: loading settings :: url = jar:file:/opt/spark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+##### python partie4_console.py brut  (outputMode append : flux brut) - 15 micro-batches, 3 affiches ici
 -------------------------------------------
-Batch: 0
+Batch: 1
 -------------------------------------------
-+------------------------------------------+----------+----------+-----+
-|window                                    |city      |status    |count|
-+------------------------------------------+----------+----------+-----+
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Fes       |COMPLETED |1    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|AUTHORIZED|2    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Rabat     |INITIATED |1    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Kenitra   |COMPLETED |1    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Marrakech |AUTHORIZED|2    |
-+------------------------------------------+----------+----------+-----+
++-----------+----+------------+--------+---------+----------+-------+----------+----------+-------------------+
+|tx_id      |type|payer_wallet|payee_id|device_id|city      |channel|status    |amount_mad|event_time         |
++-----------+----+------------+--------+---------+----------+-------+----------+----------+-------------------+
+|TX-79718418|P2M |W-12602     |M-287   |D-7afd5c |Tetouan   |QR     |INITIATED |123.41    |2026-12-22 20:41:16|
+|TX-79718369|P2P |W-11866     |W-12345 |D-30a1a5 |Fes       |USSD   |COMPLETED |836.12    |2026-12-22 20:41:16|
+|TX-79718384|P2M |W-10777     |M-232   |D-a69f83 |Casablanca|APP    |REJECTED  |84.75     |2026-12-22 20:41:17|
+|TX-79718426|P2M |W-10040     |M-015   |D-171ce7 |Marrakech |APP    |INITIATED |223.23    |2026-12-22 20:41:17|
+|TX-79718423|P2M |W-12466     |M-041   |D-4062f4 |Tanger    |QR     |INITIATED |170.91    |2026-12-22 20:41:17|
+|TX-79718428|P2M |W-12261     |M-098   |D-11da8e |Marrakech |QR     |INITIATED |149.18    |2026-12-22 20:41:18|
+|TX-79718401|P2M |W-11755     |M-280   |D-bf8ccc |Fes       |QR     |AUTHORIZED|209.38    |2026-12-22 20:41:17|
+|TX-79717605|P2M |W-11536     |M-238   |D-23ff51 |Rabat     |QR     |INITIATED |39.42     |2026-12-22 20:39:13|
+|TX-79718421|P2P |W-11928     |W-12995 |D-bc76b7 |Oujda     |APP    |INITIATED |174.9     |2026-12-22 20:41:17|
+|TX-79718408|P2P |W-11603     |W-11215 |D-381087 |Fes       |USSD   |AUTHORIZED|786.2     |2026-12-22 20:41:18|
+|TX-79718429|P2M |W-11341     |M-281   |D-272159 |Rabat     |APP    |INITIATED |79.82     |2026-12-22 20:41:18|
+|TX-79718396|P2M |W-10111     |M-243   |D-de6234 |Fes       |QR     |COMPLETED |220.9     |2026-12-22 20:41:17|
+|TX-79718421|P2P |W-11928     |W-12995 |D-bc76b7 |Oujda     |APP    |COMPLETED |174.9     |2026-12-22 20:41:19|
+|TX-79718421|P2P |W-11928     |W-12995 |D-bc76b7 |Oujda     |APP    |AUTHORIZED|174.9     |2026-12-22 20:41:18|
+|TX-79718430|P2M |W-10296     |M-278   |D-bed550 |Rabat     |APP    |INITIATED |301.35    |2026-12-22 20:41:18|
++-----------+----+------------+--------+---------+----------+-------+----------+----------+-------------------+
+only showing top 15 rows
+-------------------------------------------
+Batch: 2
+-------------------------------------------
++-----------+----+------------+--------+---------+----------+-------+----------+----------+-------------------+
+|tx_id      |type|payer_wallet|payee_id|device_id|city      |channel|status    |amount_mad|event_time         |
++-----------+----+------------+--------+---------+----------+-------+----------+----------+-------------------+
+|TX-79718678|P2M |W-10968     |M-244   |D-d489aa |Oujda     |QR     |INITIATED |270.07    |2026-12-22 20:41:54|
+|TX-79718659|P2M |W-12683     |M-118   |D-670fea |Tetouan   |QR     |COMPLETED |91.68     |2026-12-22 20:41:54|
+|TX-79718676|P2M |W-10344     |M-094   |D-39ef0a |Casablanca|QR     |INITIATED |72.08     |2026-12-22 20:41:53|
+|TX-79718681|P2P |W-11271     |W-11017 |D-098bc5 |Rabat     |APP    |INITIATED |97.18     |2026-12-22 20:41:54|
+|TX-79714649|P2M |W-10310     |M-240   |D-fbe1a2 |Rabat     |QR     |AUTHORIZED|156.64    |2026-12-22 20:31:58|
+|TX-79718660|P2P |W-11823     |W-12288 |D-c01a48 |Tanger    |APP    |COMPLETED |224.93    |2026-12-22 20:41:54|
+|TX-79718674|P2M |W-10119     |M-276   |D-d3e195 |Casablanca|QR     |AUTHORIZED|60.84     |2026-12-22 20:41:54|
+|TX-79718676|P2M |W-10344     |M-094   |D-39ef0a |Casablanca|QR     |AUTHORIZED|72.08     |2026-12-22 20:41:55|
+|TX-79718667|P2M |W-11774     |M-027   |D-67454e |Kenitra   |QR     |AUTHORIZED|488.22    |2026-12-22 20:41:54|
+|TX-79718655|P2M |W-10537     |M-083   |D-8ed81f |Casablanca|QR     |COMPLETED |146.98    |2026-12-22 20:41:55|
+|TX-79718671|P2P |W-11454     |W-11810 |D-7ab1b9 |Rabat     |APP    |AUTHORIZED|487.8     |2026-12-22 20:41:54|
+|TX-79718650|P2M |W-12714     |M-296   |D-cd3244 |Tanger    |QR     |COMPLETED |192.12    |2026-12-22 20:41:55|
+|TX-79718687|P2M |W-11954     |M-058   |D-7cd42b |Fes       |QR     |INITIATED |122.24    |2026-12-22 20:41:55|
+|TX-79718670|P2M |W-10047     |M-206   |D-0663f7 |Meknes    |QR     |AUTHORIZED|170.44    |2026-12-22 20:41:55|
+|TX-79718691|P2M |W-10600     |M-041   |D-31b8b3 |Tanger    |QR     |INITIATED |204.82    |2026-12-22 20:41:56|
++-----------+----+------------+--------+---------+----------+-------+----------+----------+-------------------+
+only showing top 15 rows
+-------------------------------------------
+Batch: 3
+-------------------------------------------
++-----------+----+------------+--------+---------+----------+-------+----------+----------+-------------------+
+|tx_id      |type|payer_wallet|payee_id|device_id|city      |channel|status    |amount_mad|event_time         |
++-----------+----+------------+--------+---------+----------+-------+----------+----------+-------------------+
+|TX-79718764|P2M |W-10030     |M-270   |D-bdf672 |Casablanca|QR     |COMPLETED |364.76    |2026-12-22 20:42:10|
+|TX-79718796|P2M |W-12492     |M-111   |D-630c51 |Casablanca|QR     |INITIATED |117.55    |2026-12-22 20:42:10|
+|TX-79718771|P2M |W-10094     |M-133   |D-b1e6d3 |Meknes    |APP    |COMPLETED |458.94    |2026-12-22 20:42:11|
+|TX-79718754|P2M |W-11450     |M-125   |D-f9f245 |Agadir    |QR     |COMPLETED |39.56     |2026-12-22 20:42:10|
+|TX-79718705|P2M |W-10919     |M-286   |D-409e3c |Marrakech |QR     |AUTHORIZED|233.28    |2026-12-22 20:42:00|
+|TX-79718622|P2M |W-12779     |M-123   |D-dff404 |Casablanca|QR     |INITIATED |614.88    |2026-12-22 20:41:45|
+|TX-79718788|P2P |W-90026     |W-12918 |D-sh0001 |Casablanca|APP    |INITIATED |271.19    |2026-12-22 20:42:10|
+|TX-79718751|P2M |W-12033     |M-146   |D-bf3ab8 |Agadir    |QR     |COMPLETED |347.47    |2026-12-22 20:42:11|
+|TX-79718777|P2M |W-12533     |M-025   |D-3778c1 |Casablanca|APP    |AUTHORIZED|2095.34   |2026-12-22 20:42:11|
+|TX-79718797|P2M |W-12481     |M-133   |D-5ec555 |Meknes    |APP    |INITIATED |2826.13   |2026-12-22 20:42:11|
+|TX-79718794|P2M |W-10654     |M-072   |D-5cbfe5 |Fes       |APP    |INITIATED |964.78    |2026-12-22 20:42:10|
+|TX-79718804|P2M |W-10860     |M-073   |D-6b360a |Marrakech |QR     |INITIATED |230.29    |2026-12-22 20:42:12|
+|TX-79718781|P2P |W-10572     |W-90057 |D-5c12d9 |Agadir    |APP    |AUTHORIZED|16.99     |2026-12-22 20:42:11|
+|TX-79718805|P2M |W-11307     |M-201   |D-b3df18 |Casablanca|QR     |INITIATED |241.11    |2026-12-22 20:42:12|
+|TX-79718712|P2M |W-11146     |M-160   |D-028962 |Rabat     |QR     |INITIATED |16.09     |2026-12-22 20:41:58|
++-----------+----+------------+--------+---------+----------+-------+----------+----------+-------------------+
+only showing top 15 rows
 
+##### python partie4_console.py complete  (outputMode complete : ville x statut) - 13 micro-batches, 3 affiches ici
+-------------------------------------------
+Batch: 1
+-------------------------------------------
++----------+----------+-----+
+|city      |status    |count|
++----------+----------+-----+
+|Agadir    |AUTHORIZED|32   |
+|Agadir    |COMPLETED |31   |
+|Agadir    |INITIATED |29   |
+|Agadir    |REJECTED  |2    |
+|Agadir    |REVERSED  |1    |
+|Casablanca|AUTHORIZED|142  |
+|Casablanca|COMPLETED |143  |
+|Casablanca|INITIATED |150  |
+|Casablanca|REJECTED  |5    |
+|Casablanca|REVERSED  |1    |
+|Fes       |AUTHORIZED|45   |
+|Fes       |COMPLETED |42   |
+|Fes       |INITIATED |50   |
+|Fes       |REJECTED  |6    |
+|Kenitra   |AUTHORIZED|25   |
+|Kenitra   |COMPLETED |28   |
+|Kenitra   |INITIATED |24   |
+|Kenitra   |REJECTED  |2    |
+|Kenitra   |REVERSED  |1    |
+|Marrakech |AUTHORIZED|48   |
+|Marrakech |COMPLETED |46   |
+|Marrakech |INITIATED |55   |
+|Marrakech |REJECTED  |1    |
+|Meknes    |AUTHORIZED|28   |
+|Meknes    |COMPLETED |30   |
+|Meknes    |INITIATED |27   |
+|Meknes    |REJECTED  |2    |
+|Oujda     |AUTHORIZED|25   |
+|Oujda     |COMPLETED |26   |
+|Oujda     |INITIATED |27   |
+|Oujda     |REJECTED  |2    |
+|Rabat     |AUTHORIZED|69   |
+|Rabat     |COMPLETED |70   |
+|Rabat     |INITIATED |77   |
+|Rabat     |REJECTED  |6    |
+|Tanger    |AUTHORIZED|52   |
+|Tanger    |COMPLETED |51   |
+|Tanger    |INITIATED |48   |
+|Tanger    |REJECTED  |2    |
+|Tetouan   |AUTHORIZED|21   |
+|Tetouan   |COMPLETED |16   |
+|Tetouan   |INITIATED |17   |
+|Tetouan   |REJECTED  |4    |
++----------+----------+-----+
+-------------------------------------------
+Batch: 2
+-------------------------------------------
++----------+----------+-----+
+|city      |status    |count|
++----------+----------+-----+
+|Agadir    |AUTHORIZED|37   |
+|Agadir    |COMPLETED |36   |
+|Agadir    |INITIATED |32   |
+|Agadir    |REJECTED  |2    |
+|Agadir    |REVERSED  |1    |
+|Casablanca|AUTHORIZED|153  |
+|Casablanca|COMPLETED |159  |
+|Casablanca|INITIATED |162  |
+|Casablanca|REJECTED  |5    |
+|Casablanca|REVERSED  |2    |
+|Fes       |AUTHORIZED|48   |
+|Fes       |COMPLETED |45   |
+|Fes       |INITIATED |53   |
+|Fes       |REJECTED  |6    |
+|Kenitra   |AUTHORIZED|28   |
+|Kenitra   |COMPLETED |28   |
+|Kenitra   |INITIATED |28   |
+|Kenitra   |REJECTED  |2    |
+|Kenitra   |REVERSED  |1    |
+|Marrakech |AUTHORIZED|52   |
+|Marrakech |COMPLETED |56   |
+|Marrakech |INITIATED |59   |
+|Marrakech |REJECTED  |2    |
+|Meknes    |AUTHORIZED|29   |
+|Meknes    |COMPLETED |30   |
+|Meknes    |INITIATED |30   |
+|Meknes    |REJECTED  |2    |
+|Oujda     |AUTHORIZED|25   |
+|Oujda     |COMPLETED |29   |
+|Oujda     |INITIATED |27   |
+|Oujda     |REJECTED  |2    |
+|Rabat     |AUTHORIZED|80   |
+|Rabat     |COMPLETED |83   |
+|Rabat     |INITIATED |83   |
+|Rabat     |REJECTED  |7    |
+|Tanger    |AUTHORIZED|63   |
+|Tanger    |COMPLETED |60   |
+|Tanger    |INITIATED |58   |
+|Tanger    |REJECTED  |2    |
+|Tetouan   |AUTHORIZED|22   |
+|Tetouan   |COMPLETED |16   |
+|Tetouan   |INITIATED |19   |
+|Tetouan   |REJECTED  |4    |
++----------+----------+-----+
+-------------------------------------------
+Batch: 3
+-------------------------------------------
++----------+----------+-----+
+|city      |status    |count|
++----------+----------+-----+
+|Agadir    |AUTHORIZED|45   |
+|Agadir    |COMPLETED |38   |
+|Agadir    |INITIATED |41   |
+|Agadir    |REJECTED  |2    |
+|Agadir    |REVERSED  |1    |
+|Casablanca|AUTHORIZED|168  |
+|Casablanca|COMPLETED |173  |
+|Casablanca|INITIATED |176  |
+|Casablanca|REJECTED  |6    |
+|Casablanca|REVERSED  |2    |
+|Fes       |AUTHORIZED|53   |
+|Fes       |COMPLETED |49   |
+|Fes       |INITIATED |55   |
+|Fes       |REJECTED  |6    |
+|Kenitra   |AUTHORIZED|29   |
+|Kenitra   |COMPLETED |34   |
+|Kenitra   |INITIATED |31   |
+|Kenitra   |REJECTED  |2    |
+|Kenitra   |REVERSED  |1    |
+|Marrakech |AUTHORIZED|54   |
+|Marrakech |COMPLETED |60   |
+|Marrakech |INITIATED |68   |
+|Marrakech |REJECTED  |3    |
+|Meknes    |AUTHORIZED|30   |
+|Meknes    |COMPLETED |30   |
+|Meknes    |INITIATED |33   |
+|Meknes    |REJECTED  |3    |
+|Oujda     |AUTHORIZED|28   |
+|Oujda     |COMPLETED |32   |
+|Oujda     |INITIATED |30   |
+|Oujda     |REJECTED  |2    |
+|Rabat     |AUTHORIZED|87   |
+|Rabat     |COMPLETED |92   |
+|Rabat     |INITIATED |89   |
+|Rabat     |REJECTED  |7    |
+|Tanger    |AUTHORIZED|66   |
+|Tanger    |COMPLETED |66   |
+|Tanger    |INITIATED |62   |
+|Tanger    |REJECTED  |2    |
+|Tetouan   |AUTHORIZED|25   |
+|Tetouan   |COMPLETED |19   |
+|Tetouan   |INITIATED |21   |
+|Tetouan   |REJECTED  |4    |
++----------+----------+-----+
+
+##### python partie4_console.py watermark  (outputMode update : fenetres 5 min, watermark 10 min) - 13 micro-batches, 3 affiches ici
 -------------------------------------------
 Batch: 1
 -------------------------------------------
 +------------------------------------------+----------+----------+-----+
 |window                                    |city      |status    |count|
 +------------------------------------------+----------+----------+-----+
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |REJECTED  |2    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Rabat     |COMPLETED |61   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |COMPLETED |26   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|REJECTED  |11   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Meknes    |AUTHORIZED|28   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Meknes    |REJECTED  |2    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tanger    |REJECTED  |7    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |AUTHORIZED|27   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Fes       |COMPLETED |56   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Rabat     |REJECTED  |7    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|AUTHORIZED|147  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tetouan   |AUTHORIZED|14   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tanger    |AUTHORIZED|42   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Kenitra   |AUTHORIZED|26   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Agadir    |REJECTED  |3    |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Fes       |AUTHORIZED|59   |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Kenitra   |INITIATED |16   |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Kenitra   |COMPLETED |13   |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Casablanca|INITIATED |144  |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Meknes    |INITIATED |28   |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Fes       |INITIATED |60   |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Marrakech |COMPLETED |35   |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Rabat     |REJECTED  |5    |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Casablanca|REJECTED  |13   |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Oujda     |INITIATED |25   |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Oujda     |AUTHORIZED|26   |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Oujda     |COMPLETED |23   |
+|{2026-12-22 20:35:00, 2026-12-22 20:40:00}|Marrakech |COMPLETED |2    |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Tetouan   |REJECTED  |1    |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Tanger    |REJECTED  |4    |
 +------------------------------------------+----------+----------+-----+
 only showing top 15 rows
-
 -------------------------------------------
 Batch: 2
 -------------------------------------------
 +------------------------------------------+----------+----------+-----+
 |window                                    |city      |status    |count|
 +------------------------------------------+----------+----------+-----+
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Rabat     |COMPLETED |78   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |COMPLETED |32   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|REJECTED  |13   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Meknes    |AUTHORIZED|37   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tanger    |REJECTED  |8    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |AUTHORIZED|29   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Fes       |COMPLETED |76   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|AUTHORIZED|175  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tetouan   |AUTHORIZED|20   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tanger    |AUTHORIZED|53   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Kenitra   |AUTHORIZED|30   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Agadir    |REJECTED  |4    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|INITIATED |188  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Fes       |INITIATED |88   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|COMPLETED |153  |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Marrakech |COMPLETED |38   |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Casablanca|INITIATED |154  |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Meknes    |INITIATED |34   |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Kenitra   |INITIATED |17   |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Kenitra   |COMPLETED |14   |
+|{2026-12-22 20:50:00, 2026-12-22 20:55:00}|Meknes    |AUTHORIZED|4    |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Fes       |INITIATED |64   |
+|{2026-12-22 20:50:00, 2026-12-22 20:55:00}|Meknes    |COMPLETED |3    |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Casablanca|REJECTED  |14   |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Oujda     |AUTHORIZED|28   |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Oujda     |INITIATED |26   |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Fes       |AUTHORIZED|61   |
+|{2026-12-22 20:50:00, 2026-12-22 20:55:00}|Oujda     |COMPLETED |3    |
+|{2026-12-22 20:50:00, 2026-12-22 20:55:00}|Oujda     |AUTHORIZED|2    |
+|{2026-12-22 20:50:00, 2026-12-22 20:55:00}|Rabat     |AUTHORIZED|3    |
 +------------------------------------------+----------+----------+-----+
 only showing top 15 rows
-
 -------------------------------------------
 Batch: 3
 -------------------------------------------
 +------------------------------------------+----------+----------+-----+
 |window                                    |city      |status    |count|
 +------------------------------------------+----------+----------+-----+
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |REJECTED  |3    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Rabat     |COMPLETED |102  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |COMPLETED |36   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|REJECTED  |16   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Meknes    |AUTHORIZED|42   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Meknes    |REJECTED  |3    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tanger    |REJECTED  |10   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |AUTHORIZED|39   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Fes       |COMPLETED |96   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|AUTHORIZED|219  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tetouan   |AUTHORIZED|27   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tanger    |AUTHORIZED|60   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Kenitra   |AUTHORIZED|34   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|INITIATED |224  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Fes       |INITIATED |97   |
+|{2026-12-22 20:50:00, 2026-12-22 20:55:00}|Meknes    |COMPLETED |5    |
+|{2026-12-22 20:45:00, 2026-12-22 20:50:00}|Casablanca|INITIATED |155  |
+|{2026-12-22 20:50:00, 2026-12-22 20:55:00}|Rabat     |AUTHORIZED|8    |
+|{2026-12-22 20:35:00, 2026-12-22 20:40:00}|Marrakech |AUTHORIZED|2    |
+|{2026-12-22 20:50:00, 2026-12-22 20:55:00}|Meknes    |AUTHORIZED|5    |
+|{2026-12-22 20:50:00, 2026-12-22 20:55:00}|Oujda     |AUTHORIZED|6    |
+|{2026-12-22 20:50:00, 2026-12-22 20:55:00}|Kenitra   |COMPLETED |2    |
+|{2026-12-22 20:50:00, 2026-12-22 20:55:00}|Oujda     |COMPLETED |6    |
+|{2026-12-22 20:35:00, 2026-12-22 20:40:00}|Casablanca|COMPLETED |2    |
+|{2026-12-22 20:50:00, 2026-12-22 20:55:00}|Agadir    |COMPLETED |11   |
+|{2026-12-22 20:50:00, 2026-12-22 20:55:00}|Agadir    |AUTHORIZED|8    |
+|{2026-12-22 20:50:00, 2026-12-22 20:55:00}|Casablanca|AUTHORIZED|18   |
+|{2026-12-22 20:50:00, 2026-12-22 20:55:00}|Fes       |AUTHORIZED|7    |
+|{2026-12-22 20:50:00, 2026-12-22 20:55:00}|Tanger    |COMPLETED |5    |
+|{2026-12-22 20:40:00, 2026-12-22 20:45:00}|Tetouan   |COMPLETED |1    |
 +------------------------------------------+----------+----------+-----+
 only showing top 15 rows
-
--------------------------------------------
-Batch: 4
--------------------------------------------
-+------------------------------------------+----------+----------+-----+
-|window                                    |city      |status    |count|
-+------------------------------------------+----------+----------+-----+
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Rabat     |COMPLETED |121  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |COMPLETED |48   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|REJECTED  |17   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Meknes    |AUTHORIZED|54   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tanger    |REJECTED  |12   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |AUTHORIZED|47   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Fes       |COMPLETED |111  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Rabat     |REJECTED  |9    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|AUTHORIZED|267  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tetouan   |AUTHORIZED|34   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tanger    |AUTHORIZED|79   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Kenitra   |AUTHORIZED|39   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Agadir    |REJECTED  |5    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|INITIATED |277  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Fes       |INITIATED |124  |
-+------------------------------------------+----------+----------+-----+
-only showing top 15 rows
-
--------------------------------------------
-Batch: 5
--------------------------------------------
-+------------------------------------------+----------+----------+-----+
-|window                                    |city      |status    |count|
-+------------------------------------------+----------+----------+-----+
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |REJECTED  |5    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Rabat     |COMPLETED |148  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |COMPLETED |58   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|REJECTED  |19   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Meknes    |AUTHORIZED|67   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tanger    |REJECTED  |15   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |AUTHORIZED|57   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Fes       |COMPLETED |132  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Rabat     |REJECTED  |11   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|AUTHORIZED|312  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tetouan   |AUTHORIZED|40   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tanger    |AUTHORIZED|102  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Kenitra   |AUTHORIZED|43   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Agadir    |REJECTED  |6    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|INITIATED |315  |
-+------------------------------------------+----------+----------+-----+
-only showing top 15 rows
-
--------------------------------------------
-Batch: 6
--------------------------------------------
-+------------------------------------------+----------+----------+-----+
-|window                                    |city      |status    |count|
-+------------------------------------------+----------+----------+-----+
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |REJECTED  |6    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Rabat     |COMPLETED |178  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |COMPLETED |71   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Meknes    |AUTHORIZED|76   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Meknes    |REJECTED  |4    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tanger    |REJECTED  |17   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |AUTHORIZED|69   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Fes       |COMPLETED |152  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Rabat     |REJECTED  |13   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|AUTHORIZED|352  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tetouan   |AUTHORIZED|47   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tanger    |AUTHORIZED|121  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Kenitra   |AUTHORIZED|52   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Agadir    |REJECTED  |7    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|INITIATED |357  |
-+------------------------------------------+----------+----------+-----+
-only showing top 15 rows
-
--------------------------------------------
-Batch: 7
--------------------------------------------
-+------------------------------------------+----------+----------+-----+
-|window                                    |city      |status    |count|
-+------------------------------------------+----------+----------+-----+
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |REJECTED  |7    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Rabat     |COMPLETED |211  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |COMPLETED |84   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|REJECTED  |21   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Meknes    |AUTHORIZED|86   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Meknes    |REJECTED  |5    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tanger    |REJECTED  |19   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Oujda     |AUTHORIZED|83   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Fes       |COMPLETED |168  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|AUTHORIZED|400  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tetouan   |AUTHORIZED|52   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Tanger    |AUTHORIZED|143  |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Kenitra   |AUTHORIZED|58   |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Agadir    |REJECTED  |8    |
-|{2026-11-22 19:20:00, 2026-11-22 19:25:00}|Casablanca|INITIATED |404  |
-+------------------------------------------+----------+----------+-----+
-only showing top 15 rows
-
+Lignes ecartees par le watermark : 27
