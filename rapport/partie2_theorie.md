@@ -85,6 +85,8 @@ Les données d'entrée sont stockées de façon durable (MinIO) et les transform
 
 ## 6. Temps mesurés (pour la comparaison de la Partie 3)
 
+Temps de l'exécution du Jalon 1 (voir `captures/p2_temps_rdd_complet.png`) ; ils varient d'un lancement à l'autre.
+
 | Calcul | Temps |
 |---|---:|
 | Moyenne par ville (`aggregateByKey`, données en cache) | 1,64 s |

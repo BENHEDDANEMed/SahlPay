@@ -30,7 +30,7 @@ Nous utilisons le micro-batch, car il faut des agrégations.
 
 `withWatermark("event_time", "10 minutes")` : watermark = plus grand `event_time` vu − 10 min. Une fenêtre dont la fin est avant le watermark est fermée.
 
-**Exemple de nos logs.** `TX-79692855 COMPLETED` : `event_time` 19:54:56, arrivé à 20:09:25, soit **869 s** (environ 15 min) de retard. Le watermark valait alors environ 19:59:24 et la fenêtre de l'événement finissait à 19:55:00 : il est **ignoré par le comptage**. Il reste présent dans Bronze. Dans un autre lancement, le mode `watermark` a écarté 27 lignes (`numRowsDroppedByWatermark`, qui compte des lignes après agrégation partielle).
+**Exemple de nos logs.** `TX-79692855 COMPLETED` : `event_time` 19:54:56, arrivé à 20:09:25, soit **869 s** (environ 15 min) de retard. Le watermark valait alors environ 19:59:24 et la fenêtre de l'événement finissait à 19:55:00 : d'après ce calcul il **serait ignoré** par le comptage. Il reste présent dans Bronze. Dans un autre lancement, le mode `watermark` a écarté 27 lignes (`numRowsDroppedByWatermark`, qui compte des lignes après agrégation partielle).
 
 Le watermark compare la **fin de la fenêtre** : un retard d'un peu plus de 10 min peut encore être accepté. En mode `complete`, rien n'est supprimé.
 

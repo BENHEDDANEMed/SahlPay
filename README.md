@@ -73,4 +73,9 @@ Après une modification de `jupyter/Dockerfile` : `docker compose up -d --build 
 # 2. Scala / GraphX : degrés, composantes connexes, PageRank (lit les exports du notebook)
 docker compose exec jupyter /opt/spark/bin/spark-shell -i graphx/Partie6GraphX.scala
 ```
-Sorties dans `lake/gold/graph_analysis/` : `cas_inhabituels`, `sommets`, `aretes`, `graphx_pagerank`, `graphx_composantes` (Parquet).
+Sorties dans `lake/gold/graph_analysis/` : `cas_inhabituels` (partitionné par `cas`), `sommets`, `aretes`, `degres_p2p_graphframes`, `graphx_pagerank`, `graphx_composantes` (Parquet).
+
+Vérifier « sans perte » et la latence après la Partie 5 :
+```
+docker compose exec jupyter /opt/spark/bin/spark-submit streaming/verifier_reprise.py
+```

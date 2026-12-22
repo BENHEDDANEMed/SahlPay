@@ -33,7 +33,9 @@ Requêtes arrêtées pendant 2 min, producer actif, puis relancées avec les mê
 
 ## 4. Offsets et consumer groups
 
-Spark ne valide **pas** ses offsets dans Kafka : `kafka-consumer-groups.sh --all-groups --describe` est vide pendant que Spark tourne. La vraie position est dans le checkpoint. Pour comparaison, un groupe témoin (`kafka-console-consumer --group temoin`, 200 messages) apparaît avec `CURRENT-OFFSET`, `LOG-END-OFFSET` et `LAG`.
+Spark ne valide **pas** ses offsets dans Kafka : pendant que Spark lit (relevé à 20:59:53), `kafka-consumer-groups.sh --all-groups --describe` ne montre **aucun groupe Spark**, seulement notre groupe témoin (`kafka-console-consumer --group temoin`, 200 messages) avec `CURRENT-OFFSET`, `LOG-END-OFFSET` et `LAG`. La vraie position de Spark est dans le checkpoint.
+
+**Sans perte** (`streaming/verifier_reprise.py`, après la reprise) : au dernier batch Silver (n° 14), les offsets 0 à 14 926, 14 689 et 14 822 sont tous dans Bronze (continus), et les **43 591** couples `(tx_id, status)` distincts correspondants sont **tous** dans Silver (0 absent).
 
 ## 5. Exactly-once
 
@@ -43,9 +45,9 @@ Spark ne valide **pas** ses offsets dans Kafka : `kafka-consumer-groups.sh --all
 
 Un sink **console** ne l'offre pas : ce qui est affiché ne peut pas être annulé, donc un batch rejoué s'affiche deux fois.
 
-Limite : « exactly-once » concerne les messages acceptés. Les événements plus en retard que le watermark peuvent être écartés de Silver ; ils restent dans Bronze.
+Limite : en général, un événement plus en retard que le watermark peut être écarté de Silver (il reste dans Bronze). Ce n'est arrivé à aucun événement dans cette exécution.
 
 ## 6. Débit, latence et reprise
 
 - Débit d'entrée : 20 événements/s en continu. Rattrapage Bronze : un micro-batch de 27 037 messages traité à environ 4 000 lignes/s.
-- Latence : de l'ordre de l'intervalle de déclenchement (10 s Bronze, 20 s Silver, 30 s Gold) plus la durée du batch ; le premier batch a pris jusqu'à 42 à 60 s. Nous n'avons pas mesuré la latence de bout en bout par événement.
+- Latence Kafka → Bronze : médiane **10.6 s** (déclenchement toutes les 10 s). Le premier batch après un démarrage a pris jusqu'à 42 à 60 s. La latence jusqu'à Silver et Gold (déclenchements de 20 et 30 s) n'a pas été mesurée.

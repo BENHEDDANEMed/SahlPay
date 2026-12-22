@@ -1,6 +1,6 @@
 // Partie 6 - GraphX (Scala) : degres, composantes connexes, PageRank.
 // Entree : sommets et aretes exportes par notebooks/partie6_graphframes.ipynb (gold/graph_analysis/).
-// Lancer depuis ~/projects/SahlPay :
+// Lancer depuis la racine du projet :
 //   docker compose exec jupyter /opt/spark/bin/spark-shell -i graphx/Partie6GraphX.scala
 
 import org.apache.spark.graphx._

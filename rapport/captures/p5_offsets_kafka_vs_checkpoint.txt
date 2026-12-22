@@ -1,13 +1,17 @@
-# Kafka : fin du topic par partition
-transactions:0:20701
-transactions:1:20777
-transactions:2:20732
-# kafka-consumer-groups.sh --all-groups --describe (pendant que Spark tourne)
-# groupe temoin : lit 200 messages puis s arrete
+# Checkpoint Silver, releve pendant le notebook 5 (vers 20:37)
+Dernier fichier d'offsets : 14
+Position par partition Kafka : {'transactions': {'2': 14822, '1': 14689, '0': 14926}}
+
+# 20:59:53 : Spark lit le topic (dernier affichage : Batch: 2)
+# kafka-consumer-groups.sh --all-groups --describe
 
 Consumer group 'temoin' has no active members.
 
 GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
-temoin          transactions    1          200             13678           13478           -               -               -
-temoin          transactions    2          0               13798           13798           -               -               -
-temoin          transactions    0          0               13947           13947           -               -               -
+temoin          transactions    1          200             21301           21101           -               -               -
+temoin          transactions    2          0               21315           21315           -               -               -
+temoin          transactions    0          0               21274           21274           -               -               -
+
+# kafka-consumer-groups.sh --list
+temoin
+# (releve plus tard que le checkpoint, apres d'autres envois : les LOG-END-OFFSET ne sont pas comparables a 20:37)

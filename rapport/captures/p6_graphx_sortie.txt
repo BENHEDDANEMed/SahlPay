@@ -1,6 +1,6 @@
 === Graphe : 6773 sommets, 17796 aretes
-
 === Top 8 degres entrants (qui recoit le plus de liens)
+M-237      commercant     60
 M-274      commercant     60
 M-281      commercant     58
 M-091      commercant     58
@@ -8,8 +8,8 @@ M-032      commercant     58
 M-193      commercant     56
 M-002      commercant     54
 M-041      commercant     53
-
 === Top 5 degrees (tous les liens)
+M-237      commercant     60
 M-274      commercant     60
 M-281      commercant     58
 M-091      commercant     58
@@ -37,11 +37,11 @@ Repartition des tailles (taille -> nombre de groupes) :
 |W-11032|3 wallets isoles|[W-11032, W-11800, W-12639]         |
 |W-10433|3 wallets isoles|[W-10433, W-11949, W-12469]         |
 +-------+----------------+------------------------------------+
-
 === Comparaison des degres (virements)
 GraphX      : 2782 wallets en 0.78 s
 GraphFrames : 2782 wallets en 2.55 s
 Wallets avec un degre different : 0
++-------+-----+--------+------+---------+
 |     id|in_gx|inDegree|out_gx|outDegree|
 +-------+-----+--------+------+---------+
 |W-90057|   42|      42|     0|        0|
@@ -54,8 +54,6 @@ Wallets avec un degre different : 0
 |W-10611|    6|       6|     2|        2|
 +-------+-----+--------+------+---------+
 only showing top 8 rows
-
-
 === Top 8 PageRank P2P
 W-90058       21.83
 W-90057       19.78

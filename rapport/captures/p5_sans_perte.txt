@@ -1,0 +1,7 @@
+dernier batch Silver : 14, offsets de fin : {'2': 14822, '1': 14689, '0': 14926}
+partition 0 : 14926 offsets sur 14926 attendus, depuis 0
+partition 1 : 14689 offsets sur 14689 attendus, depuis 0
+partition 2 : 14822 offsets sur 14822 attendus, depuis 0
+(tx_id, status) distincts attendus : 43591, dans Silver : 43591
+absents de Silver : 0 (retard min None s, max None s, retard <= 9 min : 0)
+latence Kafka -> Bronze : mediane 10.6 s
