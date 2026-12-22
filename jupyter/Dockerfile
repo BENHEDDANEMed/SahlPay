@@ -7,7 +7,8 @@ USER root
 RUN pip3 install --no-cache-dir \
         "jupyterlab>=4,<5" \
         kafka-python confluent-kafka \
-        pandas matplotlib networkx
+        pandas matplotlib networkx \
+        "graphframes-py==0.9.2"
 
 # Rendre le PySpark de l'image importable (meme version que le cluster)
 RUN ln -s "$(ls /opt/spark/python/lib/py4j-*-src.zip | head -n 1)" /opt/spark/python/lib/py4j-src.zip
