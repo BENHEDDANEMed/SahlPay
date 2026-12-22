@@ -68,15 +68,17 @@ captures = {
     2: img("p2_dag_job.png", "Partie 2 : DAG", 55) + img("p2_stages.png", "Partie 2 : stages", 45),
     3: img("p3_dag_stage.png", "Partie 3 : DAG d'un stage", 50) + img("p3_stages.png", "Partie 3 : stages", 40)
        + img("p3_explain_jointure.png", "Partie 3 : explain(True) de la jointure", 75),
-    4: extrait("Sink console, mode complete : deux micro-batches successifs (extrait)", micro),
+    4: img("p4_retard.png", "Événements à l'heure et en retard, retard maximal", 40) + extrait("Sink console, mode complete : deux micro-batches successifs (extrait)", micro),
     5: extrait("mc ls --recursive local/lake/ (extrait)", "\n".join(
             re.sub(r"-[0-9a-f]{8}-[0-9a-f-]+", "-…", re.sub(r"^\[.*?\]\s+", "", l))
             for l in lignes("p5_mc_ls_lake.txt") if "STANDARD" in l and any(x in l for x in
             ("bronze/", "city=Agadir", "_delta_log/00000000000000000000.json", "aretes/part-00000"))))
-       + extrait("DESCRIBE HISTORY de la table Gold", bloc("p5_reprise_et_history.txt", "# DESCRIBE HISTORY", 12))
+       + img("p5_history.png", "DESCRIBE HISTORY de la table Gold", 50)
+       + img("p5_reprise.png", "Reprise après arrêt : comptage avant et après", 48)
        + extrait("Reprise sans perte : Bronze comparé à Silver", "\n".join(lignes("p5_sans_perte.txt")))
        + extrait("Checkpoint Spark et kafka-consumer-groups.sh --describe", "\n".join(lignes("p5_offsets_kafka_vs_checkpoint.txt"))),
     6: img("p6_graphe_cas.png", "Sous-graphes suspects : téléphone partagé, boucles, compte collecteur", 70)
+       + img("p6_motif.png", "Motif GraphFrames : téléphone partagé", 24)
        + extrait("GraphX : composantes, comparaison des degrés et PageRank", bloc("p6_graphx_sortie.txt", "=== Composantes connexes", 60))
        + extrait("Motif GraphFrames et liste des cas suspects (sortie du notebook)", sortie_nb("partie6_graphframes"))
        + extrait("Exports Parquet (dossiers dans le lac)", "\n".join(lignes("p6_exports_parquet.txt"))),
