@@ -79,3 +79,8 @@ Vérifier « sans perte » et la latence après la Partie 5 :
 ```
 docker compose exec jupyter /opt/spark/bin/spark-submit streaming/verifier_reprise.py
 ```
+
+## Crédits
+
+Projet d'équipe — dépôt : [BENHEDDANEMed/SahlPay](https://github.com/BENHEDDANEMed/SahlPay).
+Contributeurs : BENHEDDANEMed ([@BENHEDDANEMed](https://github.com/BENHEDDANEMed)), Zineb BAQLOUL ([@BAQLOULZINEB](https://github.com/BAQLOULZINEB)).
